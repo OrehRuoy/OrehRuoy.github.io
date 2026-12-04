@@ -838,6 +838,11 @@ button {
   font-size: 0.85rem;
 }
 
+.recipe-shot figcaption a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 .recipe-sheet {
   grid-column: 1;
   grid-row: 2;
