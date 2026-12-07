@@ -2,28 +2,31 @@
   'use strict';
 
   var APP_BY_ID = {
-    '6789962999': 'Circuit Sort',
-    '6794008104': "What's 4 Dinner",
-    '6794476571': 'Spectrum Sync',
-    '6796806236': 'StimPad',
-    '6803560086': 'Taptico',
-    '6805591903': 'Oil Due',
-    '6817437890': 'Clickety',
-    '6830324321': 'SewLens'
+    '6789962999': 'circuit_sort',
+    '6794008104': 'whats4dinner',
+    '6794476571': 'spectrum_sync',
+    '6796806236': 'stimpad',
+    '6803560086': 'taptico',
+    '6805591903': 'oil_due',
+    '6817437890': 'clickety',
+    '6830324321': 'sewlens'
   };
 
   var APP_BY_PACKAGE = {
-    'com.circuitsort.screwpuzzle': 'Circuit Sort',
-    'com.whats4dinner.whats4dinner': "What's 4 Dinner",
-    'com.forkit.randomrestaurant': 'Fork It',
-    'com.sensorfit.pushupcounter': 'SensorFit',
-    'com.spectrumsync.keyboard': 'Spectrum Sync',
-    'com.stimpad.soundboard': 'StimPad',
-    'com.taptico.fidgettoys': 'Taptico'
+    'com.circuitsort.screwpuzzle': 'circuit_sort',
+    'com.whats4dinner.whats4dinner': 'whats4dinner',
+    'com.forkit.randomrestaurant': 'fork_it',
+    'com.sensorfit.pushupcounter': 'sensorfit',
+    'com.spectrumsync.keyboard': 'spectrum_sync',
+    'com.stimpad.soundboard': 'stimpad',
+    'com.taptico.fidgettoys': 'taptico',
+    'com.sewlens.app': 'sewlens',
+    'com.oildue.app': 'oil_due'
   };
 
   function storeFromHost(host) {
-    if (host === 'apps.apple.com') return 'app_store';
+    host = String(host || '').replace(/\.$/, '').toLowerCase();
+    if (host === 'apps.apple.com' || host === 'itunes.apple.com') return 'app_store';
     if (host === 'play.google.com') return 'google_play';
     return '';
   }
@@ -36,44 +39,52 @@
     return '';
   }
 
-  function textName(anchor) {
-    var text = (anchor.textContent || '').replace(/\s+/g, ' ').trim();
-    if (text && !/^(app store|google play|download on the app store|get it on google play)$/i.test(text)) {
-      return text;
-    }
-    return '';
-  }
-
-  function sectionName(anchor) {
-    var section = anchor.closest('article.showcase, article, section');
-    if (!section) return '';
-    var heading = section.querySelector('header h2, header h1, h2, h1');
-    if (!heading) return '';
-    var name = (heading.textContent || '').replace(/\s+/g, ' ').trim();
-    if (!name) return '';
-    return name.replace(/\s*[:—–-].*$/, '').trim() || name;
-  }
-
-  function appName(anchor, url) {
-    var fromUrl = appFromUrl(url);
-    if (fromUrl) return fromUrl;
+  function dataAppSlug(anchor) {
+    if (!anchor || !anchor.getAttribute) return '';
     var labeled = anchor.getAttribute('data-app');
-    if (!labeled) {
+    if (!labeled && anchor.closest) {
       var host = anchor.closest('[data-app]');
       if (host) labeled = host.getAttribute('data-app');
     }
-    if (labeled) return labeled.trim();
-    return textName(anchor) || sectionName(anchor) || 'unknown';
+    return labeled ? String(labeled).trim() : '';
+  }
+
+  function appSlug(anchor, url) {
+    var labeled = dataAppSlug(anchor);
+    if (labeled) return labeled;
+    return appFromUrl(url) || 'unknown';
+  }
+
+  function debugModeEnabled() {
+    try {
+      return /(?:^|[?&])ga_debug=1(?:&|$)/.test(window.location.search || '');
+    } catch (err) {
+      return false;
+    }
   }
 
   function send(store, app, linkUrl) {
     if (typeof gtag !== 'function') return;
-    gtag('event', 'store_click', {
+    var params = {
       store: store,
       app: app,
       link_url: linkUrl,
       transport_type: 'beacon'
-    });
+    };
+    if (debugModeEnabled()) params.debug_mode = true;
+    gtag('event', 'store_click', params);
+  }
+
+  function mapHref(href, base, dataApp) {
+    var url;
+    try {
+      url = new URL(href, base || 'https://orehruoy.com/');
+    } catch (err) {
+      return { store: '', app: (dataApp && String(dataApp).trim()) || 'unknown', link_url: href };
+    }
+    var store = storeFromHost(url.hostname);
+    var app = (dataApp && String(dataApp).trim()) || appFromUrl(url) || 'unknown';
+    return { store: store, app: app, link_url: url.href };
   }
 
   function onActivate(event) {
@@ -87,9 +98,22 @@
     }
     var store = storeFromHost(url.hostname);
     if (!store) return;
-    send(store, appName(anchor, url), url.href);
+    send(store, appSlug(anchor, url), url.href);
   }
 
-  document.addEventListener('click', onActivate, true);
-  document.addEventListener('auxclick', onActivate, true);
+  var api = {
+    APP_BY_ID: APP_BY_ID,
+    APP_BY_PACKAGE: APP_BY_PACKAGE,
+    storeFromHost: storeFromHost,
+    appFromUrl: appFromUrl,
+    appSlug: appSlug,
+    mapHref: mapHref
+  };
+
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = api;
+  } else {
+    document.addEventListener('click', onActivate, true);
+    document.addEventListener('auxclick', onActivate, true);
+  }
 })();
