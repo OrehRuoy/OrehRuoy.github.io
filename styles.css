@@ -1202,3 +1202,27 @@ button {
     transform: none !important;
   }
 }
+
+/* Cranklings */
+:root {
+  --cranklings: #f59e0b;
+}
+
+.app-card[data-accent="cranklings"]:hover { border-color: rgba(245, 158, 11, 0.45); }
+.showcase[data-accent="cranklings"]::before { background: radial-gradient(circle at 20% 30%, var(--cranklings), transparent 55%); }
+
+/* Landscape (16:7.4) screenshots */
+.carousel.is-landscape .shot {
+  width: min(460px, 80vw);
+}
+
+.carousel.is-landscape .shot img {
+  aspect-ratio: 1600 / 736;
+}
+
+.showcase-header h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 2.25rem;
+  font-weight: 400;
+}
