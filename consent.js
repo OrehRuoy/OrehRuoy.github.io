@@ -62,6 +62,22 @@
     document.head.appendChild(style);
   }
 
+  // Banner text by the page's <html lang>. English pages keep the original wording.
+  var STRINGS = {
+    en: { label: 'Analytics choice', text: 'This site uses Google Analytics to count visits and store-button clicks. Accept to allow it, or decline and the site works the same. ', link: 'Privacy details', end: '.', decline: 'Decline', accept: 'Accept' },
+    de: { label: 'Auswahl zu Analytics', text: 'Diese Website verwendet Google Analytics, um Besuche und Klicks auf Store-Buttons zu zählen. Mit „Akzeptieren“ erlaubst du das; bei „Ablehnen“ funktioniert die Website genauso. ', link: 'Datenschutzdetails', end: '.', decline: 'Ablehnen', accept: 'Akzeptieren' },
+    es: { label: 'Opción de analítica', text: 'Este sitio usa Google Analytics para contar las visitas y los clics en los botones de las tiendas. Acepta para permitirlo, o recházalo y el sitio funcionará igual. ', link: 'Detalles de privacidad', end: '.', decline: 'Rechazar', accept: 'Aceptar' },
+    fr: { label: 'Choix concernant les statistiques', text: "Ce site utilise Google Analytics pour compter les visites et les clics sur les boutons des boutiques. Acceptez pour l'autoriser, ou refusez : le site fonctionne de la même manière. ", link: 'Détails de confidentialité', end: '.', decline: 'Refuser', accept: 'Accepter' },
+    ja: { label: 'アクセス解析の選択', text: 'このサイトでは、訪問数とストアボタンのクリック数を計測するために Google アナリティクスを使用しています。許可する場合は「同意する」を選んでください。拒否してもサイトは同じように利用できます。', link: 'プライバシーの詳細', end: '', decline: '拒否する', accept: '同意する' },
+    pt: { label: 'Escolha sobre análise', text: 'Este site usa o Google Analytics para contar visitas e cliques nos botões das lojas. Aceite para permitir, ou recuse e o site funciona do mesmo jeito. ', link: 'Detalhes de privacidade', end: '.', decline: 'Recusar', accept: 'Aceitar' }
+  };
+
+  function pageStrings() {
+    var lang = '';
+    try { lang = String(document.documentElement.getAttribute('lang') || '').toLowerCase().split('-')[0]; } catch (err) { lang = ''; }
+    return Object.prototype.hasOwnProperty.call(STRINGS, lang) ? STRINGS[lang] : STRINGS.en;
+  }
+
   var returnFocus = null;
 
   function hide() {
@@ -83,31 +99,32 @@
     if (document.getElementById(ID) || !document.body) return;
     returnFocus = fromUser ? document.activeElement : null;
     injectStyle();
+    var t = pageStrings();
 
     var box = document.createElement('div');
     box.id = ID;
     box.setAttribute('role', 'region');
-    box.setAttribute('aria-label', 'Analytics choice');
+    box.setAttribute('aria-label', t.label);
 
     var p = document.createElement('p');
-    p.appendChild(document.createTextNode('This site uses Google Analytics to count visits and store-button clicks. Accept to allow it, or decline and the site works the same. '));
+    p.appendChild(document.createTextNode(t.text));
     var a = document.createElement('a');
     a.href = PRIVACY_URL;
-    a.textContent = 'Privacy details';
+    a.textContent = t.link;
     p.appendChild(a);
-    p.appendChild(document.createTextNode('.'));
+    if (t.end) p.appendChild(document.createTextNode(t.end));
 
     var row = document.createElement('div');
     row.className = 'oc-row';
     var decline = document.createElement('button');
     decline.type = 'button';
     decline.className = 'oc-decline';
-    decline.textContent = 'Decline';
+    decline.textContent = t.decline;
     decline.addEventListener('click', function () { choose('denied'); });
     var accept = document.createElement('button');
     accept.type = 'button';
     accept.className = 'oc-accept';
-    accept.textContent = 'Accept';
+    accept.textContent = t.accept;
     accept.addEventListener('click', function () { choose('granted'); });
     row.appendChild(decline);
     row.appendChild(accept);
