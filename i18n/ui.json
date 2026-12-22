@@ -1,0 +1,8 @@
+{
+  "en": { "native": "English", "switchLabel": "Language" },
+  "de": { "native": "Deutsch", "switchLabel": "Sprache" },
+  "es": { "native": "Español", "switchLabel": "Idioma" },
+  "fr": { "native": "Français", "switchLabel": "Langue" },
+  "ja": { "native": "日本語", "switchLabel": "言語" },
+  "pt": { "native": "Português", "switchLabel": "Idioma" }
+}

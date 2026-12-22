@@ -1226,3 +1226,172 @@ button {
   font-size: 2.25rem;
   font-weight: 400;
 }
+
+/* Language switcher (header) */
+.nav {
+  gap: 0.75rem;
+}
+
+.lang-switch {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.lang-switch summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 36px;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--glass-border);
+  border-radius: 999px;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.lang-switch summary::-webkit-details-marker {
+  display: none;
+}
+
+.lang-switch summary:hover,
+.lang-switch[open] summary {
+  color: var(--text);
+}
+
+.lang-switch summary:focus-visible {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+
+.lang-globe {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+
+.lang-menu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.5rem);
+  z-index: 120;
+  min-width: 170px;
+  margin: 0;
+  padding: 0.35rem;
+  list-style: none;
+  border: 1px solid var(--glass-border);
+  border-radius: 14px;
+  background: #161412;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+}
+
+.lang-menu a {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: 10px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  white-space: nowrap;
+}
+
+.lang-menu a:hover,
+.lang-menu a:focus-visible {
+  background: rgba(255, 248, 235, 0.08);
+  color: var(--text);
+}
+
+.lang-menu a[aria-current="true"] {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.lang-menu .lang-code {
+  min-width: 1.6rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  opacity: 0.75;
+}
+
+/* Language suggestion banner (English pages only) */
+.lang-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 0.55rem 1rem;
+  background: #1d1a17;
+  border-bottom: 1px solid var(--glass-border);
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.lang-banner a {
+  color: #e0b15a;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.lang-banner a:hover {
+  color: var(--text);
+}
+
+.lang-banner-close {
+  min-width: 36px;
+  min-height: 36px;
+  border-radius: 999px;
+  color: var(--text-muted);
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.lang-banner-close:hover {
+  color: var(--text);
+}
+
+/* Phones: logo + switcher on the first row, nav links on the row below. */
+@media (max-width: 720px) {
+  .nav {
+    flex-wrap: wrap;
+    row-gap: 0.4rem;
+  }
+
+  .nav-logo {
+    order: 1;
+  }
+
+  .nav > .lang-switch {
+    order: 2;
+    margin-left: auto;
+  }
+
+  .nav-links {
+    order: 3;
+    flex: 1 0 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav {
+    gap: 0.5rem;
+    padding: 0.65rem 0.9rem;
+  }
+
+  .nav-links {
+    gap: 0.75rem;
+  }
+
+  .lang-switch summary {
+    padding: 0.3rem 0.55rem;
+  }
+}

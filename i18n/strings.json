@@ -1,0 +1,1979 @@
+{
+ "OrehRuoy — Developer Portfolio": {
+  "de": "OrehRuoy — Entwickler-Portfolio",
+  "es": "OrehRuoy — Portafolio de desarrollador",
+  "fr": "OrehRuoy — Portfolio de développeur",
+  "ja": "OrehRuoy — 開発者ポートフォリオ",
+  "pt": "OrehRuoy — Portfólio de desenvolvedor"
+ },
+ "Apps": {
+  "de": "Apps",
+  "ja": "アプリ"
+ },
+ "Guides": {
+  "de": "Ratgeber",
+  "es": "Guías",
+  "fr": "Guides",
+  "ja": "ガイド",
+  "pt": "Guias"
+ },
+ "Educators": {
+  "de": "Lehrkräfte",
+  "es": "Docentes",
+  "fr": "Enseignants",
+  "ja": "教育者向け",
+  "pt": "Educadores"
+ },
+ "Schools": {
+  "de": "Schulen",
+  "es": "Escuelas",
+  "fr": "Écoles",
+  "ja": "学校向け",
+  "pt": "Escolas"
+ },
+ "Contact": {
+  "de": "Kontakt",
+  "es": "Contacto",
+  "fr": "Contact",
+  "ja": "お問い合わせ",
+  "pt": "Contato"
+ },
+ "Indie Android &amp; iOS Developer": {
+  "de": "Unabhängiger Android- &amp; iOS-Entwickler",
+  "es": "Desarrollador independiente de Android e iOS",
+  "fr": "Développeur indépendant Android &amp; iOS",
+  "ja": "インディー Android &amp; iOS 開発者",
+  "pt": "Desenvolvedor independente de Android e iOS"
+ },
+ "Games, food, fitness, and sensory tools — built for real people who want less friction and more joy in everyday moments.": {
+  "de": "Spiele, Essen, Fitness und sensorische Tools — gemacht für echte Menschen, die weniger Reibung und mehr Freude im Alltag wollen.",
+  "es": "Juegos, comida, fitness y herramientas sensoriales, creados para personas reales que quieren menos fricción y más alegría en el día a día.",
+  "fr": "Jeux, cuisine, fitness et outils sensoriels — conçus pour de vraies personnes qui veulent moins de friction et plus de plaisir au quotidien.",
+  "ja": "ゲーム、料理、フィットネス、感覚系ツール — 日常のちょっとした手間を減らし、毎日をもっと楽しくしたい人のために作っています。",
+  "pt": "Jogos, comida, fitness e ferramentas sensoriais — feitos para pessoas reais que querem menos atrito e mais alegria no dia a dia."
+ },
+ "Explore apps": {
+  "de": "Apps entdecken",
+  "es": "Explorar apps",
+  "fr": "Découvrir les apps",
+  "ja": "アプリを見る",
+  "pt": "Explorar apps"
+ },
+ "The maker's mirror": {
+  "de": "Der Spiegel des Machers",
+  "es": "El espejo del creador",
+  "fr": "Le miroir du créateur",
+  "ja": "作り手の鏡",
+  "pt": "O espelho do criador"
+ },
+ "Eleven projects. Tap a card to jump in.": {
+  "de": "Elf Projekte. Tippe auf eine Karte, um loszulegen.",
+  "es": "Once proyectos. Toca una tarjeta para entrar.",
+  "fr": "Onze projets. Touchez une carte pour y accéder.",
+  "ja": "11のプロジェクト。カードをタップしてご覧ください。",
+  "pt": "Onze projetos. Toque em um cartão para entrar."
+ },
+ "All": {
+  "de": "Alle",
+  "es": "Todo",
+  "fr": "Tout",
+  "ja": "すべて",
+  "pt": "Tudo"
+ },
+ "Games": {
+  "de": "Spiele",
+  "es": "Juegos",
+  "fr": "Jeux",
+  "ja": "ゲーム",
+  "pt": "Jogos"
+ },
+ "Food": {
+  "de": "Essen",
+  "es": "Comida",
+  "fr": "Cuisine",
+  "ja": "フード",
+  "pt": "Comida"
+ },
+ "Fitness": {
+  "ja": "フィットネス"
+ },
+ "Sensory": {
+  "de": "Sensorik",
+  "es": "Sensorial",
+  "fr": "Sensoriel",
+  "ja": "感覚",
+  "pt": "Sensorial"
+ },
+ "Tools": {
+  "de": "Tools",
+  "es": "Herramientas",
+  "fr": "Outils",
+  "ja": "ツール",
+  "pt": "Ferramentas"
+ },
+ "Craft": {
+  "de": "Handarbeit",
+  "es": "Manualidades",
+  "fr": "Loisirs créatifs",
+  "ja": "手芸",
+  "pt": "Artesanato"
+ },
+ "Sort screws. Fix circuits.": {
+  "de": "Schrauben sortieren. Schaltkreise reparieren.",
+  "es": "Ordena tornillos. Repara circuitos.",
+  "fr": "Triez les vis. Réparez les circuits.",
+  "ja": "ネジを仕分けて、回路を修理しよう。",
+  "pt": "Separe parafusos. Conserte circuitos."
+ },
+ "Drag, wind up, launch and score.": {
+  "de": "Ziehen, aufziehen, loslassen und punkten.",
+  "es": "Arrastra, da cuerda, lanza y anota.",
+  "fr": "Glissez, remontez, lancez et marquez.",
+  "ja": "ドラッグして、巻き上げて、発射して、得点しよう。",
+  "pt": "Arraste, dê corda, lance e marque."
+ },
+ "Android soon": {
+  "de": "Android bald",
+  "es": "Android pronto",
+  "fr": "Android bientôt",
+  "ja": "Android 近日公開",
+  "pt": "Android em breve"
+ },
+ "Spin it. Cook it. Love it.": {
+  "de": "Drehen. Kochen. Genießen.",
+  "es": "Gira. Cocina. Disfruta.",
+  "fr": "Tournez. Cuisinez. Savourez.",
+  "ja": "回して、作って、楽しもう。",
+  "pt": "Gire. Cozinhe. Aproveite."
+ },
+ "Can't decide? Say Fork It.": {
+  "de": "Unentschlossen? Sag Fork It.",
+  "es": "¿No te decides? Di Fork It.",
+  "fr": "Vous hésitez ? Dites Fork It.",
+  "ja": "決められない？Fork It におまかせ。",
+  "pt": "Não consegue decidir? Diga Fork It."
+ },
+ "Hands-free. Auto-counted.": {
+  "de": "Freihändig. Automatisch gezählt.",
+  "es": "Manos libres. Conteo automático.",
+  "fr": "Mains libres. Comptage automatique.",
+  "ja": "ハンズフリーで自動カウント。",
+  "pt": "Mãos livres. Contagem automática."
+ },
+ "Tone Checker &amp; social language coach.": {
+  "de": "Tonfall-Check &amp; Coach für soziale Sprache.",
+  "es": "Detector de tono y coach de lenguaje social.",
+  "fr": "Analyseur de ton &amp; coach de langage social.",
+  "ja": "トーンチェッカー＆ソーシャル言語コーチ。",
+  "pt": "Verificador de tom e coach de linguagem social."
+ },
+ "Android overlay": {
+  "de": "Android-Overlay",
+  "es": "Superposición en Android",
+  "fr": "Superposition Android",
+  "ja": "Android オーバーレイ",
+  "pt": "Sobreposição no Android"
+ },
+ "iOS keyboard": {
+  "de": "iOS-Tastatur",
+  "es": "Teclado en iOS",
+  "fr": "Clavier iOS",
+  "ja": "iOS キーボード",
+  "pt": "Teclado no iOS"
+ },
+ "Feel every sound.": {
+  "de": "Fühle jeden Klang.",
+  "es": "Siente cada sonido.",
+  "fr": "Ressentez chaque son.",
+  "ja": "すべての音を感じよう。",
+  "pt": "Sinta cada som."
+ },
+ "Haptic fidget &amp; focus tool.": {
+  "de": "Haptisches Fidget- &amp; Fokus-Tool.",
+  "es": "Fidget háptico y herramienta de concentración.",
+  "fr": "Fidget haptique &amp; outil de concentration.",
+  "ja": "触覚フィジェット＆集中ツール。",
+  "pt": "Fidget háptico e ferramenta de foco."
+ },
+ "Multi-car service log &amp; alerts.": {
+  "de": "Wartungsprotokoll &amp; Erinnerungen für mehrere Autos.",
+  "es": "Registro de mantenimiento y alertas para varios coches.",
+  "fr": "Carnet d'entretien &amp; alertes multi-voitures.",
+  "ja": "複数台の車の整備記録＆通知。",
+  "pt": "Registro de manutenção e alertas para vários carros."
+ },
+ "Crochet, knit &amp; stitch counter.": {
+  "de": "Reihenzähler zum Häkeln, Stricken &amp; Sticken.",
+  "es": "Contador de vueltas para crochet, punto y bordado.",
+  "fr": "Compteur de rangs pour crochet, tricot &amp; broderie.",
+  "ja": "かぎ針編み・棒針編み・刺繍の段数カウンター。",
+  "pt": "Contador de carreiras para crochê, tricô e bordado."
+ },
+ "Made-to-measure PDF patterns.": {
+  "de": "Maßgeschneiderte PDF-Schnittmuster.",
+  "es": "Patrones PDF a medida.",
+  "fr": "Patrons PDF sur mesure.",
+  "ja": "オーダーメイドのPDF型紙。",
+  "pt": "Moldes em PDF sob medida."
+ },
+ "Short, useful notes — then a link to the store if the tool fits.": {
+  "de": "Kurze, nützliche Notizen — und ein Link zum Store, falls das Tool passt.",
+  "es": "Notas breves y útiles, y un enlace a la tienda si la herramienta te sirve.",
+  "fr": "Des notes courtes et utiles — puis un lien vers la boutique si l'outil vous convient.",
+  "ja": "短くて役立つメモ — 気に入ったツールがあればストアへのリンクもあります。",
+  "pt": "Notas curtas e úteis — e um link para a loja se a ferramenta servir para você."
+ },
+ "A quiet fidget for a shared desk": {
+  "de": "Ein leiser Fidget für den gemeinsamen Schreibtisch",
+  "es": "Un fidget silencioso para un escritorio compartido",
+  "fr": "Un fidget silencieux pour un bureau partagé",
+  "ja": "共有デスクでも使える静かなフィジェット",
+  "pt": "Um fidget silencioso para uma mesa compartilhada"
+ },
+ "Metallic clicks from the Taptic Engine — not from a speaker.": {
+  "de": "Metallische Klicks von der Taptic Engine — nicht aus einem Lautsprecher.",
+  "es": "Clics metálicos del Taptic Engine, no de un altavoz.",
+  "fr": "Des clics métalliques du Taptic Engine — pas d'un haut-parleur.",
+  "ja": "スピーカーではなく、Taptic Engine による金属的なクリック感。",
+  "pt": "Cliques metálicos do Taptic Engine — não de um alto-falante."
+ },
+ "Rewrite before you hit Send": {
+  "de": "Umschreiben, bevor du auf Senden drückst",
+  "es": "Reescribe antes de pulsar Enviar",
+  "fr": "Reformulez avant d'appuyer sur Envoyer",
+  "ja": "送信する前に書き直そう",
+  "pt": "Reescreva antes de tocar em Enviar"
+ },
+ "Catch blunt phrasing while you still have time to change it.": {
+  "de": "Erkenne schroffe Formulierungen, solange du sie noch ändern kannst.",
+  "es": "Detecta frases bruscas mientras aún tienes tiempo de cambiarlas.",
+  "fr": "Repérez les formulations brusques tant que vous avez encore le temps de les changer.",
+  "ja": "まだ変更できるうちに、ぶっきらぼうな言い回しに気づこう。",
+  "pt": "Perceba frases ríspidas enquanto ainda dá tempo de mudá-las."
+ },
+ "Can't decide dinner?": {
+  "de": "Keine Idee fürs Abendessen?",
+  "es": "¿No sabes qué cenar?",
+  "fr": "Vous ne savez pas quoi manger ce soir ?",
+  "ja": "夕食に迷ったら？",
+  "pt": "Não sabe o que fazer para o jantar?"
+ },
+ "Spin a recipe at home, or pick a nearby restaurant.": {
+  "de": "Dreh zu Hause ein Rezept, oder wähle ein Restaurant in der Nähe.",
+  "es": "Gira una receta en casa o elige un restaurante cercano.",
+  "fr": "Tirez une recette à la maison, ou choisissez un restaurant à proximité.",
+  "ja": "家でレシピを回すか、近くのレストランを選びましょう。",
+  "pt": "Gire uma receita em casa ou escolha um restaurante por perto."
+ },
+ "Weeknight recipes": {
+  "de": "Rezepte für die Woche",
+  "es": "Recetas entre semana",
+  "fr": "Recettes de semaine",
+  "ja": "平日のレシピ",
+  "pt": "Receitas para a semana"
+ },
+ "Five dinners you can cook after work, plus a plan that holds them.": {
+  "de": "Fünf Abendessen, die du nach der Arbeit kochen kannst, plus ein Plan, der sie zusammenhält.",
+  "es": "Cinco cenas que puedes cocinar después del trabajo, más un plan que las organiza.",
+  "fr": "Cinq dîners à cuisiner après le travail, plus un planning qui les rassemble.",
+  "ja": "仕事のあとに作れる夕食5品と、それらをまとめる献立プラン。",
+  "pt": "Cinco jantares que você pode cozinhar depois do trabalho, além de um plano que os organiza."
+ },
+ "How Taptico's fidgets feel": {
+  "de": "Wie sich Tapticos Fidgets anfühlen",
+  "es": "Cómo se sienten los fidgets de Taptico",
+  "fr": "Les sensations des fidgets de Taptico",
+  "ja": "Taptico のフィジェットの感触",
+  "pt": "Como são as sensações dos fidgets do Taptico"
+ },
+ "Lock detents, heavy toggles, a magnetic slider, and the rest.": {
+  "de": "Schloss-Rasten, schwere Kippschalter, ein magnetischer Schieberegler und mehr.",
+  "es": "Muescas de candado, interruptores pesados, un deslizador magnético y más.",
+  "fr": "Crans de cadenas, interrupteurs lourds, curseur magnétique et le reste.",
+  "ja": "ダイヤル錠のカチカチ感、重いトグルスイッチ、磁石のスライダーなど。",
+  "pt": "Cliques de cadeado, interruptores pesados, um controle deslizante magnético e muito mais."
+ },
+ "A satisfying screw-sorting puzzle about matching colored screws into bins to repair old electronics. 175+ levels, daily challenges, power tools, and a workbench that grows as you progress.": {
+  "de": "Ein befriedigendes Schrauben-Sortierpuzzle, bei dem du farbige Schrauben passenden Behältern zuordnest, um alte Elektronik zu reparieren. Über 175 Level, tägliche Herausforderungen, Elektrowerkzeuge und eine Werkbank, die mit deinem Fortschritt wächst.",
+  "es": "Un satisfactorio puzle de ordenar tornillos en el que colocas tornillos de colores en sus contenedores para reparar aparatos electrónicos antiguos. Más de 175 niveles, retos diarios, herramientas eléctricas y un banco de trabajo que crece a medida que avanzas.",
+  "fr": "Un puzzle de tri de vis satisfaisant où vous rangez des vis colorées dans les bons bacs pour réparer de vieux appareils électroniques. Plus de 175 niveaux, des défis quotidiens, des outils électriques et un établi qui grandit au fil de votre progression.",
+  "ja": "色付きのネジを対応する箱に仕分けて、古い電化製品を修理する、気持ちいいネジ仕分けパズル。175以上のレベル、デイリーチャレンジ、電動工具、進めるほど広がる作業台。",
+  "pt": "Um jogo de quebra-cabeça satisfatório de separar parafusos, em que você coloca parafusos coloridos nas caixas certas para consertar eletrônicos antigos. Mais de 175 níveis, desafios diários, ferramentas elétricas e uma bancada que cresce conforme você avança."
+ },
+ "Available in 26 languages.": {
+  "de": "In 26 Sprachen verfügbar.",
+  "es": "Disponible en 26 idiomas.",
+  "fr": "Disponible en 26 langues.",
+  "ja": "26言語に対応。",
+  "pt": "Disponível em 26 idiomas."
+ },
+ "Privacy": {
+  "de": "Datenschutz",
+  "es": "Privacidad",
+  "fr": "Confidentialité",
+  "ja": "プライバシー",
+  "pt": "Privacidade"
+ },
+ "Official Preview": {
+  "de": "Offizieller Trailer",
+  "es": "Avance oficial",
+  "fr": "Aperçu officiel",
+  "ja": "公式プレビュー",
+  "pt": "Prévia oficial"
+ },
+ "One slot away": {
+  "de": "Ein Platz zu wenig",
+  "es": "A un hueco de lograrlo",
+  "fr": "À une case près",
+  "ja": "あと1マス",
+  "pt": "Faltou um espaço"
+ },
+ "Just unscrew it": {
+  "de": "Einfach aufschrauben",
+  "es": "Solo hay que destornillarlo",
+  "fr": "Il suffit de dévisser",
+  "ja": "ネジを外すだけ",
+  "pt": "É só desparafusar"
+ },
+ "A landscape arena game built around one simple move: drag a monster card onto the arena, hold to wind it up, and launch it across the opponent's end line. Collect 12 wind-up monsters, build a squad of up to 4, climb a 12-stage Challenge Ladder, and come back for a new Daily Challenge every day.": {
+  "de": "Ein Arena-Spiel im Querformat, das auf einer einfachen Bewegung beruht: Ziehe eine Monsterkarte auf die Arena, halte gedrückt, um sie aufzuziehen, und schleudere sie über die Grundlinie des Gegners. Sammle 12 Aufzieh-Monster, stelle ein Team aus bis zu 4 zusammen, erklimme eine Challenge Ladder mit 12 Stufen und komm jeden Tag für eine neue Daily Challenge zurück.",
+  "es": "Un juego de arena en horizontal basado en un movimiento muy sencillo: arrastra una carta de monstruo a la arena, mantén pulsado para darle cuerda y lánzalo más allá de la línea de fondo del rival. Colecciona 12 monstruos de cuerda, forma un equipo de hasta 4, sube por una Challenge Ladder de 12 etapas y vuelve cada día por un nuevo Daily Challenge.",
+  "fr": "Un jeu d'arène en mode paysage qui repose sur un geste tout simple : glissez une carte de monstre sur l'arène, maintenez pour le remonter, et lancez-le au-delà de la ligne de fond adverse. Collectionnez 12 monstres à remontoir, formez une équipe de 4 maximum, gravissez une Challenge Ladder de 12 étapes et revenez chaque jour pour un nouveau Daily Challenge.",
+  "ja": "シンプルな操作がひとつの軸になった横画面のアリーナゲームです。モンスターカードをアリーナにドラッグし、長押しで巻き上げ、相手のエンドラインの向こうへ発射します。巻き上げモンスターを12体集め、最大4体のチームを組み、12ステージの Challenge Ladder を登り、毎日新しい Daily Challenge に挑戦しましょう。",
+  "pt": "Um jogo de arena na horizontal baseado em um movimento simples: arraste uma carta de monstro para a arena, segure para dar corda e lance-o além da linha de fundo do adversário. Colecione 12 monstros de corda, monte um time de até 4, suba uma Challenge Ladder de 12 fases e volte todo dia para um novo Daily Challenge."
+ },
+ "Available in 11 languages.": {
+  "de": "In 11 Sprachen verfügbar.",
+  "es": "Disponible en 11 idiomas.",
+  "fr": "Disponible en 11 langues.",
+  "ja": "11言語に対応。",
+  "pt": "Disponível em 11 idiomas."
+ },
+ "Android: Coming Soon (in testing)": {
+  "de": "Android: Demnächst (in der Testphase)",
+  "es": "Android: próximamente (en pruebas)",
+  "fr": "Android : bientôt disponible (en test)",
+  "ja": "Android：近日公開（テスト中）",
+  "pt": "Android: em breve (em testes)"
+ },
+ "More about Cranklings": {
+  "de": "Mehr über Cranklings",
+  "es": "Más sobre Cranklings",
+  "fr": "En savoir plus sur Cranklings",
+  "ja": "Cranklings についてもっと見る",
+  "pt": "Mais sobre Cranklings"
+ },
+ "Stuck on dinner? Spin filters for food type, diet, cook time, and allergies — then get a full recipe with ingredients and steps. Save favorites, track your Culinary Passport streaks, and go Premium for unlimited searches and a weekly meal planner.": {
+  "de": "Keine Idee fürs Abendessen? Drehe Filter für Art des Essens, Ernährungsweise, Kochzeit und Allergien — und erhalte ein komplettes Rezept mit Zutaten und Schritten. Speichere Favoriten, verfolge deine Culinary-Passport-Serien und hol dir Premium für unbegrenzte Suchen und einen Wochenplaner.",
+  "es": "¿No sabes qué cenar? Gira los filtros de tipo de comida, dieta, tiempo de cocción y alergias, y obtén una receta completa con ingredientes y pasos. Guarda tus favoritos, sigue tus rachas del Culinary Passport y pásate a Premium para búsquedas ilimitadas y un planificador semanal de comidas.",
+  "fr": "Vous ne savez pas quoi manger ? Tournez les filtres de type de plat, régime, temps de cuisson et allergies — puis obtenez une recette complète avec ingrédients et étapes. Enregistrez vos favoris, suivez vos séries du Culinary Passport et passez à Premium pour des recherches illimitées et un planning de repas hebdomadaire.",
+  "ja": "夕食に迷ったら？料理の種類、食事制限、調理時間、アレルギーのフィルターを回して、材料と手順つきの完全なレシピを受け取りましょう。お気に入りを保存し、Culinary Passport の連続記録を追いかけ、Premium なら検索無制限と週間献立プランナーが使えます。",
+  "pt": "Sem ideia para o jantar? Gire os filtros de tipo de comida, dieta, tempo de preparo e alergias — e receba uma receita completa com ingredientes e passos. Salve favoritos, acompanhe suas sequências do Culinary Passport e assine o Premium para buscas ilimitadas e um planejador semanal de refeições."
+ },
+ "Available on iPhone in English, German, French, Spanish, and Portuguese.": {
+  "de": "Auf dem iPhone verfügbar auf Englisch, Deutsch, Französisch, Spanisch und Portugiesisch.",
+  "es": "Disponible en iPhone en inglés, alemán, francés, español y portugués.",
+  "fr": "Disponible sur iPhone en anglais, allemand, français, espagnol et portugais.",
+  "ja": "iPhone では英語、ドイツ語、フランス語、スペイン語、ポルトガル語に対応。",
+  "pt": "Disponível no iPhone em inglês, alemão, francês, espanhol e português."
+ },
+ "Recipe localization, metric and imperial unit conversion, and more reliable Culinary Passport streaks ship in the next update.": {
+  "de": "Lokalisierte Rezepte, Umrechnung zwischen metrischen und imperialen Einheiten und zuverlässigere Culinary-Passport-Serien kommen mit dem nächsten Update.",
+  "es": "La localización de recetas, la conversión entre unidades métricas e imperiales y unas rachas del Culinary Passport más fiables llegarán en la próxima actualización.",
+  "fr": "La localisation des recettes, la conversion entre unités métriques et impériales et des séries du Culinary Passport plus fiables arriveront dans la prochaine mise à jour.",
+  "ja": "レシピのローカライズ、メートル法とヤード・ポンド法の単位変換、より安定した Culinary Passport の連続記録は、次回のアップデートで追加されます。",
+  "pt": "A localização das receitas, a conversão entre unidades métricas e imperiais e sequências do Culinary Passport mais confiáveis chegam na próxima atualização."
+ },
+ "Recipes": {
+  "de": "Rezepte",
+  "es": "Recetas",
+  "fr": "Recettes",
+  "ja": "レシピ",
+  "pt": "Receitas"
+ },
+ "Spin dinner": {
+  "de": "Abendessen drehen",
+  "es": "Gira la cena",
+  "fr": "Tirez votre dîner",
+  "ja": "夕食を回す",
+  "pt": "Gire o jantar"
+ },
+ "Just spin": {
+  "de": "Einfach drehen",
+  "es": "Solo gira",
+  "fr": "Il suffit de tourner",
+  "ja": "回すだけ",
+  "pt": "É só girar"
+ },
+ "As easy as dinner": {
+  "de": "So einfach wie Abendessen",
+  "es": "Tan fácil como cenar",
+  "fr": "Aussi simple qu'un dîner",
+  "ja": "夕食はこんなに簡単",
+  "pt": "Tão fácil quanto jantar"
+ },
+ "A fast random restaurant picker for nights when nobody wants to choose. Pick a vibe, tap Fork It, and get a nearby spot with ratings, directions, or delivery — then spin again if it's not the one.": {
+  "de": "Ein schneller Zufallsgenerator für Restaurants, für Abende, an denen niemand entscheiden will. Wähle eine Stimmung, tippe auf Fork It und erhalte einen Ort in der Nähe mit Bewertungen, Wegbeschreibung oder Lieferung — und dreh noch einmal, falls es nicht passt.",
+  "es": "Un selector rápido de restaurantes al azar para las noches en que nadie quiere elegir. Elige un estilo, toca Fork It y obtén un sitio cercano con valoraciones, indicaciones o entrega a domicilio; y vuelve a girar si no es el indicado.",
+  "fr": "Un sélecteur de restaurant aléatoire et rapide pour les soirs où personne ne veut choisir. Choisissez une ambiance, touchez Fork It et obtenez une adresse à proximité avec notes, itinéraire ou livraison — puis relancez si ce n'est pas la bonne.",
+  "ja": "誰も決めたがらない夜のための、すばやいランダムレストラン選び。気分を選んで Fork It をタップすると、評価、経路案内、デリバリー付きで近くのお店が表示されます。気に入らなければもう一度回しましょう。",
+  "pt": "Um seletor rápido de restaurantes aleatórios para as noites em que ninguém quer escolher. Escolha um estilo, toque em Fork It e receba um lugar por perto com avaliações, rotas ou delivery — e gire de novo se não for o ideal."
+ },
+ "Just Fork It": {
+  "de": "Einfach Fork It",
+  "es": "Simplemente Fork It",
+  "fr": "Simplement Fork It",
+  "ja": "とにかく Fork It",
+  "pt": "Simplesmente Fork It"
+ },
+ "Turn your phone into a hands-free workout counter. Place your device, start a set, and SensorFit uses proximity and accelerometer sensors to count push-ups, squats, sit-ups, and more — no tapping mid-set, no smartwatch required.": {
+  "de": "Mach dein Handy zum freihändigen Trainingszähler. Leg dein Gerät hin, starte einen Satz, und SensorFit zählt mit Näherungs- und Beschleunigungssensoren Liegestütze, Kniebeugen, Sit-ups und mehr — kein Tippen mitten im Satz, keine Smartwatch nötig.",
+  "es": "Convierte tu teléfono en un contador de entrenamientos manos libres. Coloca el dispositivo, empieza una serie y SensorFit usa los sensores de proximidad y el acelerómetro para contar flexiones, sentadillas, abdominales y más, sin tocar la pantalla a mitad de serie y sin necesidad de smartwatch.",
+  "fr": "Transformez votre téléphone en compteur d'entraînement mains libres. Posez votre appareil, lancez une série, et SensorFit utilise les capteurs de proximité et l'accéléromètre pour compter pompes, squats, abdominaux et plus encore — sans toucher l'écran en pleine série, sans montre connectée.",
+  "ja": "スマホをハンズフリーのワークアウトカウンターに。端末を置いてセットを始めると、SensorFit が近接センサーと加速度センサーで腕立て伏せ、スクワット、腹筋などをカウントします。セット中にタップする必要も、スマートウォッチも不要です。",
+  "pt": "Transforme seu celular em um contador de treinos com as mãos livres. Posicione o aparelho, comece uma série e o SensorFit usa os sensores de proximidade e o acelerômetro para contar flexões, agachamentos, abdominais e muito mais — sem tocar na tela no meio da série e sem precisar de smartwatch."
+ },
+ "Auto-count every rep": {
+  "de": "Jede Wiederholung automatisch zählen",
+  "es": "Cuenta cada repetición automáticamente",
+  "fr": "Comptez chaque répétition automatiquement",
+  "ja": "すべての回数を自動カウント",
+  "pt": "Conte cada repetição automaticamente"
+ },
+ "Stop counting in your head": {
+  "de": "Hör auf, im Kopf mitzuzählen",
+  "es": "Deja de contar mentalmente",
+  "fr": "Arrêtez de compter dans votre tête",
+  "ja": "頭の中で数えるのはもうやめよう",
+  "pt": "Pare de contar de cabeça"
+ },
+ "An AI tone coach that helps you write with confidence in texts, chat, social media, and email. Real-time feedback catches blunt or intense phrasing before you hit send — with smart rewrites and privacy-first setup. Built especially for autistic and neurodivergent users, and anyone who overthinks the Send button.": {
+  "de": "Ein Tonfall-Coach, der dir hilft, in SMS, Chats, sozialen Medien und E-Mails selbstbewusst zu schreiben. Echtzeit-Feedback erkennt schroffe oder heftige Formulierungen, bevor du auf Senden drückst — mit cleveren Umformulierungen und einer Einrichtung, bei der Datenschutz an erster Stelle steht. Speziell für autistische und neurodivergente Menschen entwickelt, und für alle, die zu viel über den Senden-Button nachdenken.",
+  "es": "Un coach de tono que te ayuda a escribir con confianza en mensajes, chats, redes sociales y correo. La información en tiempo real detecta frases bruscas o intensas antes de pulsar enviar, con reescrituras inteligentes y una configuración que prioriza la privacidad. Pensado especialmente para personas autistas y neurodivergentes, y para cualquiera que le dé demasiadas vueltas al botón Enviar.",
+  "fr": "Un coach de ton qui vous aide à écrire avec assurance dans vos SMS, chats, réseaux sociaux et e-mails. Un retour en temps réel repère les formulations brusques ou trop intenses avant d'appuyer sur Envoyer — avec des reformulations intelligentes et une configuration qui privilégie la confidentialité. Conçu en particulier pour les personnes autistes et neurodivergentes, et pour tous ceux qui réfléchissent trop avant d'appuyer sur Envoyer.",
+  "ja": "テキスト、チャット、SNS、メールで自信を持って書くためのトーンコーチ。送信する前に、ぶっきらぼうだったり強すぎたりする言い回しをリアルタイムのフィードバックで知らせ、賢い書き換え案を提示します。プライバシーを優先した設定です。自閉症やニューロダイバージェントの方、そして送信ボタンの前で考えすぎてしまうすべての方のために作られました。",
+  "pt": "Um coach de tom que ajuda você a escrever com confiança em mensagens, chats, redes sociais e e-mails. O feedback em tempo real identifica frases ríspidas ou intensas antes de você tocar em enviar — com reescritas inteligentes e uma configuração que prioriza a privacidade. Feito especialmente para pessoas autistas e neurodivergentes, e para quem pensa demais antes de apertar Enviar."
+ },
+ "Real-time phrasing coach": {
+  "de": "Formulierungs-Coach in Echtzeit",
+  "es": "Coach de redacción en tiempo real",
+  "fr": "Coach de formulation en temps réel",
+  "ja": "リアルタイムの言い回しコーチ",
+  "pt": "Coach de escrita em tempo real"
+ },
+ "Fix texting anxiety": {
+  "de": "Schluss mit Schreib-Stress",
+  "es": "Adiós a la ansiedad al escribir",
+  "fr": "Fini le stress des messages",
+  "ja": "メッセージの不安を解消",
+  "pt": "Chega de ansiedade nas mensagens"
+ },
+ "Android — live now": {
+  "de": "Android — jetzt verfügbar",
+  "es": "Android: ya disponible",
+  "fr": "Android — disponible maintenant",
+  "ja": "Android — 配信中",
+  "pt": "Android — disponível agora"
+ },
+ "A background coach that watches what you type in the apps you already use — social media, chat, SMS, and email — and flags tone before you hit send. Keep your current keyboard.": {
+  "de": "Ein Coach im Hintergrund, der beobachtet, was du in den Apps tippst, die du ohnehin nutzt — soziale Medien, Chat, SMS und E-Mail — und den Tonfall markiert, bevor du auf Senden drückst. Behalte deine gewohnte Tastatur.",
+  "es": "Un coach en segundo plano que observa lo que escribes en las apps que ya usas (redes sociales, chat, SMS y correo) y señala el tono antes de pulsar enviar. Conserva tu teclado actual.",
+  "fr": "Un coach en arrière-plan qui observe ce que vous tapez dans les apps que vous utilisez déjà — réseaux sociaux, chat, SMS et e-mail — et signale le ton avant que vous n'appuyiez sur Envoyer. Gardez votre clavier habituel.",
+  "ja": "普段使っているアプリ（SNS、チャット、SMS、メール）で入力した内容をバックグラウンドで見守り、送信前にトーンを知らせるコーチです。今のキーボードはそのまま使えます。",
+  "pt": "Um coach em segundo plano que acompanha o que você digita nos apps que já usa — redes sociais, chat, SMS e e-mail — e sinaliza o tom antes de você tocar em enviar. Continue usando seu teclado atual."
+ },
+ "iOS — live as a keyboard": {
+  "de": "iOS — verfügbar als Tastatur",
+  "es": "iOS: disponible como teclado",
+  "fr": "iOS — disponible sous forme de clavier",
+  "ja": "iOS — キーボードとして配信中",
+  "pt": "iOS — disponível como teclado"
+ },
+ "On iPhone, Spectrum Sync is a custom keyboard. Switch to it with the globe key in Messages, Mail, WhatsApp, and more. Coaching appears as a pill above the keyboard with rewrite suggestions — same coach, different plumbing.": {
+  "de": "Auf dem iPhone ist Spectrum Sync eine eigene Tastatur. Wechsle mit der Globus-Taste in Nachrichten, Mail, WhatsApp und mehr dorthin. Das Coaching erscheint als Pille über der Tastatur mit Umformulierungsvorschlägen — derselbe Coach, andere Technik.",
+  "es": "En iPhone, Spectrum Sync es un teclado personalizado. Cambia a él con la tecla del globo en Mensajes, Mail, WhatsApp y más. El coaching aparece como una píldora encima del teclado con sugerencias de reescritura: el mismo coach, con otra integración.",
+  "fr": "Sur iPhone, Spectrum Sync est un clavier personnalisé. Passez-y avec la touche globe dans Messages, Mail, WhatsApp et plus encore. Le coaching apparaît sous forme de pastille au-dessus du clavier avec des suggestions de reformulation — le même coach, une intégration différente.",
+  "ja": "iPhone では、Spectrum Sync はカスタムキーボードです。メッセージ、メール、WhatsApp などで地球儀キーを使って切り替えます。コーチングは書き換え候補とともにキーボードの上のピル型表示に現れます。同じコーチを、違う仕組みで。",
+  "pt": "No iPhone, o Spectrum Sync é um teclado personalizado. Alterne para ele com a tecla do globo no Mensagens, Mail, WhatsApp e outros. O coaching aparece como uma pílula acima do teclado com sugestões de reescrita — o mesmo coach, com outra integração."
+ },
+ "Audio sensory fidget. Feel every sound.": {
+  "de": "Akustischer sensorischer Fidget. Fühle jeden Klang.",
+  "es": "Fidget sensorial de audio. Siente cada sonido.",
+  "fr": "Fidget sensoriel audio. Ressentez chaque son.",
+  "ja": "音の感覚フィジェット。すべての音を感じよう。",
+  "pt": "Fidget sensorial de áudio. Sinta cada som."
+ },
+ "A sensory sound tool for neurodivergent users — tap into calm, focus, and sensory joy with a library of stim sounds. Save favorites, explore soothing audio textures, and unlock the full soundboard with StimPad Plus.": {
+  "de": "Ein sensorisches Klang-Tool für neurodivergente Menschen — finde Ruhe, Fokus und sensorische Freude mit einer Bibliothek von Stim-Klängen. Speichere Favoriten, entdecke wohltuende Klangtexturen und schalte das komplette Soundboard mit StimPad Plus frei.",
+  "es": "Una herramienta de sonidos sensoriales para personas neurodivergentes: encuentra calma, concentración y disfrute sensorial con una biblioteca de sonidos stim. Guarda favoritos, explora texturas de audio relajantes y desbloquea el soundboard completo con StimPad Plus.",
+  "fr": "Un outil de sons sensoriels pour les personnes neurodivergentes — trouvez le calme, la concentration et le plaisir sensoriel avec une bibliothèque de sons de stimulation. Enregistrez vos favoris, explorez des textures sonores apaisantes et débloquez tout le soundboard avec StimPad Plus.",
+  "ja": "ニューロダイバージェントの方のための感覚サウンドツール — スティム音のライブラリで、落ち着き、集中、感覚の楽しさを。お気に入りを保存し、心地よい音のテクスチャを楽しみ、StimPad Plus でサウンドボードをすべて解放できます。",
+  "pt": "Uma ferramenta de sons sensoriais para pessoas neurodivergentes — encontre calma, foco e prazer sensorial com uma biblioteca de sons de stim. Salve favoritos, explore texturas sonoras relaxantes e desbloqueie o soundboard completo com o StimPad Plus."
+ },
+ "Available in English, French, German, Japanese, Portuguese, and Spanish.": {
+  "de": "Verfügbar auf Englisch, Französisch, Deutsch, Japanisch, Portugiesisch und Spanisch.",
+  "es": "Disponible en inglés, francés, alemán, japonés, portugués y español.",
+  "fr": "Disponible en anglais, français, allemand, japonais, portugais et espagnol.",
+  "ja": "英語、フランス語、ドイツ語、日本語、ポルトガル語、スペイン語に対応。",
+  "pt": "Disponível em inglês, francês, alemão, japonês, português e espanhol."
+ },
+ "Quiet metallic fidget toys with real iPhone haptics — clicks, pops, and slides from the Taptic Engine. Spin a combination lock, snap heavy toggle switches, drag a magnetic slider, then unlock a desk cube, spinner, zipper, pop-it, and more. Three toys free forever. No ads, no account, one-time lifetime unlock.": {
+  "de": "Leise metallische Fidget-Toys mit echter iPhone-Haptik — Klicks, Plopps und Gleiten von der Taptic Engine. Dreh ein Zahlenschloss, lass schwere Kippschalter einrasten, zieh einen magnetischen Schieberegler und schalte dann einen Schreibtischwürfel, Spinner, Reißverschluss, Pop-it und mehr frei. Drei Toys für immer kostenlos. Keine Werbung, kein Konto, einmalige Freischaltung auf Lebenszeit.",
+  "es": "Fidget toys metálicos y silenciosos con la háptica real del iPhone: clics, pops y deslizamientos del Taptic Engine. Gira un candado de combinación, acciona interruptores pesados, arrastra un deslizador magnético y desbloquea un cubo de escritorio, un spinner, una cremallera, un pop-it y más. Tres juguetes gratis para siempre. Sin anuncios, sin cuenta, con un desbloqueo de por vida de pago único.",
+  "fr": "Des fidget toys métalliques et silencieux avec le vrai retour haptique de l'iPhone — clics, pops et glissements du Taptic Engine. Tournez un cadenas à combinaison, actionnez de lourds interrupteurs, faites glisser un curseur magnétique, puis débloquez un cube de bureau, un spinner, une fermeture éclair, un pop-it et plus encore. Trois jouets gratuits pour toujours. Pas de publicité, pas de compte, un déblocage à vie en un seul achat.",
+  "ja": "本物の iPhone の触覚フィードバックを備えた、静かで金属的なフィジェットトイ — Taptic Engine によるクリック、ポップ、スライド。ダイヤル錠を回し、重いトグルスイッチを倒し、磁石のスライダーをドラッグ。さらにデスクキューブ、スピナー、ジッパー、プッシュポップなどを解放できます。3つのトイはずっと無料。広告なし、アカウント不要、買い切りの永久アンロック。",
+  "pt": "Fidget toys metálicos e silenciosos com o háptico real do iPhone — cliques, pops e deslizes do Taptic Engine. Gire um cadeado de combinação, acione interruptores pesados, arraste um controle deslizante magnético e depois desbloqueie um cubo de mesa, um spinner, um zíper, um pop-it e muito mais. Três brinquedos grátis para sempre. Sem anúncios, sem conta, desbloqueio vitalício em pagamento único."
+ },
+ "Available in English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, and Chinese.": {
+  "de": "Verfügbar auf Englisch, Französisch, Deutsch, Italienisch, Japanisch, Koreanisch, Portugiesisch, Spanisch und Chinesisch.",
+  "es": "Disponible en inglés, francés, alemán, italiano, japonés, coreano, portugués, español y chino.",
+  "fr": "Disponible en anglais, français, allemand, italien, japonais, coréen, portugais, espagnol et chinois.",
+  "ja": "英語、フランス語、ドイツ語、イタリア語、日本語、韓国語、ポルトガル語、スペイン語、中国語に対応。",
+  "pt": "Disponível em inglês, francês, alemão, italiano, japonês, coreano, português, espanhol e chinês."
+ },
+ "Metal clicks, no ads": {
+  "de": "Metall-Klicks, keine Werbung",
+  "es": "Clics metálicos, sin anuncios",
+  "fr": "Clics métalliques, sans pub",
+  "ja": "金属のクリック音、広告なし",
+  "pt": "Cliques metálicos, sem anúncios"
+ },
+ "A local car maintenance log for iPhone — oil, tires, brakes, and receipts, without CARFAX, ads, or an account. One car is free forever. A $2.99 one-time unlock adds extra vehicles, date reminders, and archive. Everything stays on the phone.": {
+  "de": "Ein lokales Wartungsprotokoll fürs Auto auf dem iPhone — Öl, Reifen, Bremsen und Belege, ohne CARFAX, Werbung oder Konto. Ein Auto ist für immer kostenlos. Eine einmalige Freischaltung fügt weitere Fahrzeuge, Terminerinnerungen und ein Archiv hinzu. Alles bleibt auf dem Handy.",
+  "es": "Un registro local de mantenimiento del coche para iPhone: aceite, neumáticos, frenos y recibos, sin CARFAX, anuncios ni cuenta. Un coche es gratis para siempre. Un desbloqueo de pago único añade más vehículos, recordatorios por fecha y archivo. Todo se queda en el teléfono.",
+  "fr": "Un carnet d'entretien automobile local pour iPhone — huile, pneus, freins et reçus, sans CARFAX, sans publicité ni compte. Une voiture est gratuite pour toujours. Un déblocage unique ajoute d'autres véhicules, des rappels par date et une archive. Tout reste sur le téléphone.",
+  "ja": "iPhone 用のローカルな車のメンテナンス記録 — オイル、タイヤ、ブレーキ、レシートを、CARFAX、広告、アカウントなしで。1台はずっと無料。買い切りのアンロックで、追加の車、日付リマインダー、アーカイブが使えます。すべてスマホの中に保存されます。",
+  "pt": "Um registro local de manutenção do carro para iPhone — óleo, pneus, freios e recibos, sem CARFAX, anúncios ou conta. Um carro é grátis para sempre. Um desbloqueio em pagamento único adiciona mais veículos, lembretes por data e arquivo. Tudo fica no celular."
+ },
+ "Available in English, French, German, Portuguese, and Spanish.": {
+  "de": "Verfügbar auf Englisch, Französisch, Deutsch, Portugiesisch und Spanisch.",
+  "es": "Disponible en inglés, francés, alemán, portugués y español.",
+  "fr": "Disponible en anglais, français, allemand, portugais et espagnol.",
+  "ja": "英語、フランス語、ドイツ語、ポルトガル語、スペイン語に対応。",
+  "pt": "Disponível em inglês, francês, alemão, português e espanhol."
+ },
+ "A big, calm row counter for knitting and crochet. The whole screen is the button, so you can tap without looking. One full project is free. A one-time unlock adds unlimited projects, linked repeat counters, and row alerts. No ads, no account, no subscription.": {
+  "de": "Ein großer, ruhiger Reihenzähler zum Stricken und Häkeln. Der ganze Bildschirm ist der Knopf, sodass du tippen kannst, ohne hinzusehen. Ein komplettes Projekt ist kostenlos. Eine einmalige Freischaltung bringt unbegrenzte Projekte, verknüpfte Wiederholungszähler und Reihen-Hinweise. Keine Werbung, kein Konto, kein Abo.",
+  "es": "Un contador de vueltas grande y tranquilo para punto y crochet. Toda la pantalla es el botón, así que puedes tocar sin mirar. Un proyecto completo es gratis. Un desbloqueo de pago único añade proyectos ilimitados, contadores de repeticiones vinculados y avisos de vuelta. Sin anuncios, sin cuenta, sin suscripción.",
+  "fr": "Un grand compteur de rangs apaisant pour le tricot et le crochet. Tout l'écran sert de bouton, vous pouvez donc toucher sans regarder. Un projet complet est gratuit. Un déblocage unique ajoute des projets illimités, des compteurs de répétitions liés et des alertes de rang. Pas de publicité, pas de compte, pas d'abonnement.",
+  "ja": "棒針編みとかぎ針編みのための、大きくて落ち着いた段数カウンター。画面全体がボタンなので、見なくてもタップできます。1つのプロジェクト全体が無料。買い切りのアンロックで、プロジェクト無制限、連動するリピートカウンター、段数アラートが使えます。広告なし、アカウント不要、サブスクなし。",
+  "pt": "Um contador de carreiras grande e tranquilo para tricô e crochê. A tela inteira é o botão, então você pode tocar sem olhar. Um projeto completo é grátis. Um desbloqueio em pagamento único adiciona projetos ilimitados, contadores de repetição vinculados e alertas de carreira. Sem anúncios, sem conta, sem assinatura."
+ },
+ "Made-to-measure PDF drafting.": {
+  "de": "Maßgeschneiderte PDF-Schnittmuster.",
+  "es": "Patrones PDF a medida.",
+  "fr": "Patrons PDF sur mesure.",
+  "ja": "オーダーメイドのPDF型紙作成。",
+  "pt": "Modelagem de moldes em PDF sob medida."
+ },
+ "A sewing pattern maker that drafts made-to-measure PDF patterns from your measurements. Show it a photo of a garment you like, measure once, and print a custom-fit pattern at home. The first pattern is free. A one-time unlock drafts as many as you like. No ads, no account, no subscription.": {
+  "de": "Ein Schnittmuster-Maker, der aus deinen Maßen maßgeschneiderte PDF-Schnittmuster erstellt. Zeig ihm ein Foto eines Kleidungsstücks, das dir gefällt, miss einmal und drucke zu Hause ein passgenaues Schnittmuster. Das erste Schnittmuster ist kostenlos. Mit einer einmaligen Freischaltung erstellst du so viele, wie du möchtest. Keine Werbung, kein Konto, kein Abo.",
+  "es": "Un creador de patrones de costura que genera patrones PDF a medida a partir de tus medidas. Muéstrale una foto de una prenda que te guste, mide una vez e imprime en casa un patrón a tu medida. El primer patrón es gratis. Con un desbloqueo de pago único puedes crear tantos como quieras. Sin anuncios, sin cuenta, sin suscripción.",
+  "fr": "Un créateur de patrons de couture qui trace des patrons PDF sur mesure à partir de vos mensurations. Montrez-lui la photo d'un vêtement qui vous plaît, prenez vos mesures une fois et imprimez chez vous un patron à vos mesures. Le premier patron est gratuit. Un déblocage unique permet d'en tracer autant que vous voulez. Pas de publicité, pas de compte, pas d'abonnement.",
+  "ja": "あなたの寸法からオーダーメイドのPDF型紙を作成するソーイングパターンメーカー。気に入った服の写真を見せて、一度採寸すれば、ぴったりの型紙を自宅で印刷できます。最初の型紙は無料。買い切りのアンロックで、好きなだけ作成できます。広告なし、アカウント不要、サブスクなし。",
+  "pt": "Um criador de moldes de costura que gera moldes em PDF sob medida a partir das suas medidas. Mostre uma foto de uma peça de roupa de que você gosta, tire as medidas uma vez e imprima em casa um molde no seu tamanho. O primeiro molde é grátis. Com um desbloqueio em pagamento único, você cria quantos quiser. Sem anúncios, sem conta, sem assinatura."
+ },
+ "Available in English, German, French, Spanish, Portuguese, Japanese, Italian, and Dutch.": {
+  "de": "Verfügbar auf Englisch, Deutsch, Französisch, Spanisch, Portugiesisch, Japanisch, Italienisch und Niederländisch.",
+  "es": "Disponible en inglés, alemán, francés, español, portugués, japonés, italiano y neerlandés.",
+  "fr": "Disponible en anglais, allemand, français, espagnol, portugais, japonais, italien et néerlandais.",
+  "ja": "英語、ドイツ語、フランス語、スペイン語、ポルトガル語、日本語、イタリア語、オランダ語に対応。",
+  "pt": "Disponível em inglês, alemão, francês, espanhol, português, japonês, italiano e holandês."
+ },
+ "Teachers &amp; therapists: free classroom codes": {
+  "de": "Lehrkräfte &amp; Therapeuten: kostenlose Codes für den Unterricht",
+  "es": "Docentes y terapeutas: códigos gratuitos para el aula",
+  "fr": "Enseignants &amp; thérapeutes : codes classe gratuits",
+  "ja": "先生・セラピストの方へ：無料のクラスルームコード",
+  "pt": "Professores e terapeutas: códigos gratuitos para a sala de aula"
+ },
+ "&copy; 2026 Brock Hall. All rights reserved.": {
+  "de": "&copy; 2026 Brock Hall. Alle Rechte vorbehalten.",
+  "es": "&copy; 2026 Brock Hall. Todos los derechos reservados.",
+  "fr": "&copy; 2026 Brock Hall. Tous droits réservés.",
+  "ja": "&copy; 2026 Brock Hall. All rights reserved.",
+  "pt": "&copy; 2026 Brock Hall. Todos os direitos reservados."
+ },
+ "OrehRuoy — indie Android & iOS developer. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, and SewLens.": {
+  "de": "OrehRuoy — unabhängiger Android- &amp; iOS-Entwickler. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety und SewLens.",
+  "es": "OrehRuoy: desarrollador independiente de Android e iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety y SewLens.",
+  "fr": "OrehRuoy — développeur indépendant Android &amp; iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety et SewLens.",
+  "ja": "OrehRuoy — インディー Android &amp; iOS 開発者。Circuit Sort、Cranklings、What's 4 Dinner、Fork It、SensorFit、Spectrum Sync、StimPad、Taptico、Oil Due、Clickety、SewLens。",
+  "pt": "OrehRuoy — desenvolvedor independente de Android e iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety e SewLens."
+ },
+ "Main": {
+  "de": "Hauptnavigation",
+  "es": "Principal",
+  "fr": "Principal",
+  "ja": "メイン",
+  "pt": "Principal"
+ },
+ "OrehRuoy written on a framed mirror on a wood desk with a recipe book, fork, circuit board, and fitness figurine": {
+  "de": "OrehRuoy, geschrieben auf einen gerahmten Spiegel auf einem Holzschreibtisch mit Rezeptbuch, Gabel, Platine und Fitnessfigur",
+  "es": "OrehRuoy escrito en un espejo con marco sobre un escritorio de madera con un libro de recetas, un tenedor, una placa de circuito y una figura de fitness",
+  "fr": "OrehRuoy écrit sur un miroir encadré posé sur un bureau en bois avec un livre de recettes, une fourchette, un circuit imprimé et une figurine de fitness",
+  "ja": "レシピ本、フォーク、回路基板、フィットネスの置物が並ぶ木の机の上で、額入りの鏡に書かれた OrehRuoy",
+  "pt": "OrehRuoy escrito em um espelho com moldura sobre uma mesa de madeira com um livro de receitas, um garfo, uma placa de circuito e um boneco de fitness"
+ },
+ "Filter apps by category": {
+  "de": "Apps nach Kategorie filtern",
+  "es": "Filtrar apps por categoría",
+  "fr": "Filtrer les apps par catégorie",
+  "ja": "カテゴリーでアプリを絞り込む",
+  "pt": "Filtrar apps por categoria"
+ },
+ "Circuit Sort icon": {
+  "de": "Circuit-Sort-Symbol",
+  "es": "Icono de Circuit Sort",
+  "fr": "Icône de Circuit Sort",
+  "ja": "Circuit Sort のアイコン",
+  "pt": "Ícone do Circuit Sort"
+ },
+ "Download on the App Store": {
+  "de": "Laden im App Store",
+  "es": "Descargar en el App Store",
+  "fr": "Télécharger dans l'App Store",
+  "ja": "App Store からダウンロード",
+  "pt": "Baixar na App Store"
+ },
+ "Get it on Google Play": {
+  "de": "Jetzt bei Google Play",
+  "es": "Disponible en Google Play",
+  "fr": "Disponible sur Google Play",
+  "ja": "Google Play で手に入れよう",
+  "pt": "Disponível no Google Play"
+ },
+ "Circuit Sort - Official Preview": {
+  "de": "Circuit Sort – Offizieller Trailer",
+  "es": "Circuit Sort: avance oficial",
+  "fr": "Circuit Sort – Aperçu officiel",
+  "ja": "Circuit Sort - 公式プレビュー",
+  "pt": "Circuit Sort - Prévia oficial"
+ },
+ "Circuit Sort official preview thumbnail": {
+  "de": "Vorschaubild des offiziellen Circuit-Sort-Trailers",
+  "es": "Miniatura del avance oficial de Circuit Sort",
+  "fr": "Vignette de l'aperçu officiel de Circuit Sort",
+  "ja": "Circuit Sort 公式プレビューのサムネイル",
+  "pt": "Miniatura da prévia oficial do Circuit Sort"
+ },
+ "I was ONE slot away — Circuit Sort daily": {
+  "de": "Mir fehlte EIN Platz — Circuit Sort täglich",
+  "es": "Me faltaba UN hueco — Circuit Sort diario",
+  "fr": "Il me manquait UNE case — Circuit Sort quotidien",
+  "ja": "あと1マスだった — Circuit Sort デイリー",
+  "pt": "Faltou UM espaço — Circuit Sort diário"
+ },
+ "Circuit Sort daily short thumbnail": {
+  "de": "Vorschaubild des täglichen Circuit-Sort-Shorts",
+  "es": "Miniatura del short diario de Circuit Sort",
+  "fr": "Vignette du short quotidien de Circuit Sort",
+  "ja": "Circuit Sort デイリーショートのサムネイル",
+  "pt": "Miniatura do short diário do Circuit Sort"
+ },
+ "POV: Just unscrew it — Circuit Sort": {
+  "de": "POV: Einfach aufschrauben — Circuit Sort",
+  "es": "POV: solo hay que destornillarlo — Circuit Sort",
+  "fr": "POV : il suffit de dévisser — Circuit Sort",
+  "ja": "POV：ネジを外すだけ — Circuit Sort",
+  "pt": "POV: é só desparafusar — Circuit Sort"
+ },
+ "Circuit Sort POV short thumbnail": {
+  "de": "Vorschaubild des Circuit-Sort-POV-Shorts",
+  "es": "Miniatura del short POV de Circuit Sort",
+  "fr": "Vignette du short POV de Circuit Sort",
+  "ja": "Circuit Sort POV ショートのサムネイル",
+  "pt": "Miniatura do short POV do Circuit Sort"
+ },
+ "Previous screenshot": {
+  "de": "Vorheriger Screenshot",
+  "es": "Captura anterior",
+  "fr": "Capture précédente",
+  "ja": "前のスクリーンショット",
+  "pt": "Captura anterior"
+ },
+ "Sort every bolt": {
+  "de": "Sortiere jede Schraube",
+  "es": "Ordena cada tornillo",
+  "fr": "Triez chaque boulon",
+  "ja": "すべてのボルトを仕分けよう",
+  "pt": "Separe cada parafuso"
+ },
+ "Circuit Sort — sort every bolt": {
+  "de": "Circuit Sort — sortiere jede Schraube",
+  "es": "Circuit Sort — ordena cada tornillo",
+  "fr": "Circuit Sort — triez chaque boulon",
+  "ja": "Circuit Sort — すべてのボルトを仕分けよう",
+  "pt": "Circuit Sort — separe cada parafuso"
+ },
+ "175+ levels": {
+  "de": "Über 175 Level",
+  "es": "Más de 175 niveles",
+  "fr": "Plus de 175 niveaux",
+  "ja": "175以上のレベル",
+  "pt": "Mais de 175 níveis"
+ },
+ "Circuit Sort — 175+ levels": {
+  "de": "Circuit Sort — über 175 Level",
+  "es": "Circuit Sort — más de 175 niveles",
+  "fr": "Circuit Sort — plus de 175 niveaux",
+  "ja": "Circuit Sort — 175以上のレベル",
+  "pt": "Circuit Sort — mais de 175 níveis"
+ },
+ "Arcade mode": {
+  "de": "Arcade-Modus",
+  "es": "Modo arcade",
+  "fr": "Mode arcade",
+  "ja": "アーケードモード",
+  "pt": "Modo arcade"
+ },
+ "Circuit Sort — arcade mode": {
+  "de": "Circuit Sort — Arcade-Modus",
+  "es": "Circuit Sort — modo arcade",
+  "fr": "Circuit Sort — mode arcade",
+  "ja": "Circuit Sort — アーケードモード",
+  "pt": "Circuit Sort — modo arcade"
+ },
+ "Chain combos": {
+  "de": "Ketten-Combos",
+  "es": "Combos en cadena",
+  "fr": "Combos en chaîne",
+  "ja": "チェーンコンボ",
+  "pt": "Combos em cadeia"
+ },
+ "Circuit Sort — chain combos": {
+  "de": "Circuit Sort — Ketten-Combos",
+  "es": "Circuit Sort — combos en cadena",
+  "fr": "Circuit Sort — combos en chaîne",
+  "ja": "Circuit Sort — チェーンコンボ",
+  "pt": "Circuit Sort — combos em cadeia"
+ },
+ "Make it yours": {
+  "de": "Mach es zu deinem",
+  "es": "Hazlo tuyo",
+  "fr": "Personnalisez-le",
+  "ja": "自分好みに",
+  "pt": "Deixe do seu jeito"
+ },
+ "Circuit Sort — make it yours": {
+  "de": "Circuit Sort — mach es zu deinem",
+  "es": "Circuit Sort — hazlo tuyo",
+  "fr": "Circuit Sort — personnalisez-le",
+  "ja": "Circuit Sort — 自分好みに",
+  "pt": "Circuit Sort — deixe do seu jeito"
+ },
+ "Next screenshot": {
+  "de": "Nächster Screenshot",
+  "es": "Captura siguiente",
+  "fr": "Capture suivante",
+  "ja": "次のスクリーンショット",
+  "pt": "Próxima captura"
+ },
+ "Cranklings icon": {
+  "de": "Cranklings-Symbol",
+  "es": "Icono de Cranklings",
+  "fr": "Icône de Cranklings",
+  "ja": "Cranklings のアイコン",
+  "pt": "Ícone do Cranklings"
+ },
+ "Download Cranklings on the App Store": {
+  "de": "Cranklings im App Store laden",
+  "es": "Descargar Cranklings en el App Store",
+  "fr": "Télécharger Cranklings dans l'App Store",
+  "ja": "App Store で Cranklings をダウンロード",
+  "pt": "Baixar Cranklings na App Store"
+ },
+ "Wind up, launch and score": {
+  "de": "Aufziehen, loslassen und punkten",
+  "es": "Da cuerda, lanza y anota",
+  "fr": "Remontez, lancez et marquez",
+  "ja": "巻き上げて、発射して、得点しよう",
+  "pt": "Dê corda, lance e marque"
+ },
+ "Cranklings arena battle on Sunny Meadow": {
+  "de": "Cranklings-Arenakampf auf Sunny Meadow",
+  "es": "Batalla en la arena de Cranklings en Sunny Meadow",
+  "fr": "Combat dans l'arène de Cranklings sur Sunny Meadow",
+  "ja": "Sunny Meadow での Cranklings のアリーナバトル",
+  "pt": "Batalha na arena do Cranklings em Sunny Meadow"
+ },
+ "Quick battles and a 12-stage challenge": {
+  "de": "Schnelle Kämpfe und eine Herausforderung mit 12 Stufen",
+  "es": "Batallas rápidas y un reto de 12 etapas",
+  "fr": "Combats rapides et un défi de 12 étapes",
+  "ja": "クイックバトルと12ステージのチャレンジ",
+  "pt": "Batalhas rápidas e um desafio de 12 fases"
+ },
+ "Cranklings main menu with Challenge Ladder, Quick Battle and Daily Challenge": {
+  "de": "Cranklings-Hauptmenü mit Challenge Ladder, Quick Battle und Daily Challenge",
+  "es": "Menú principal de Cranklings con Challenge Ladder, Quick Battle y Daily Challenge",
+  "fr": "Menu principal de Cranklings avec Challenge Ladder, Quick Battle et Daily Challenge",
+  "ja": "Challenge Ladder、Quick Battle、Daily Challenge のある Cranklings のメインメニュー",
+  "pt": "Menu principal do Cranklings com Challenge Ladder, Quick Battle e Daily Challenge"
+ },
+ "Build your squad": {
+  "de": "Stelle dein Team zusammen",
+  "es": "Forma tu equipo",
+  "fr": "Composez votre équipe",
+  "ja": "チームを編成しよう",
+  "pt": "Monte seu time"
+ },
+ "Cranklings squad builder with 12 monster cards": {
+  "de": "Cranklings-Teambuilder mit 12 Monsterkarten",
+  "es": "Creador de equipos de Cranklings con 12 cartas de monstruo",
+  "fr": "Créateur d'équipe de Cranklings avec 12 cartes de monstre",
+  "ja": "12枚のモンスターカードがある Cranklings のチーム編成画面",
+  "pt": "Montagem de time do Cranklings com 12 cartas de monstro"
+ },
+ "Climb the Challenge Ladder": {
+  "de": "Erklimme die Challenge Ladder",
+  "es": "Sube por la Challenge Ladder",
+  "fr": "Gravissez la Challenge Ladder",
+  "ja": "Challenge Ladder を登ろう",
+  "pt": "Suba a Challenge Ladder"
+ },
+ "Cranklings Challenge Ladder with 12 stages": {
+  "de": "Cranklings Challenge Ladder mit 12 Stufen",
+  "es": "Challenge Ladder de Cranklings con 12 etapas",
+  "fr": "Challenge Ladder de Cranklings avec 12 étapes",
+  "ja": "12ステージの Cranklings Challenge Ladder",
+  "pt": "Challenge Ladder do Cranklings com 12 fases"
+ },
+ "Collect all 12 monsters": {
+  "de": "Sammle alle 12 Monster",
+  "es": "Colecciona los 12 monstruos",
+  "fr": "Collectionnez les 12 monstres",
+  "ja": "12体すべてのモンスターを集めよう",
+  "pt": "Colecione os 12 monstros"
+ },
+ "Cranklings Monsterpedia showing the monster collection": {
+  "de": "Cranklings Monsterpedia mit der Monstersammlung",
+  "es": "Monsterpedia de Cranklings con la colección de monstruos",
+  "fr": "Monsterpedia de Cranklings montrant la collection de monstres",
+  "ja": "モンスターコレクションを表示する Cranklings の Monsterpedia",
+  "pt": "Monsterpedia do Cranklings mostrando a coleção de monstros"
+ },
+ "What's 4 Dinner icon": {
+  "de": "What's-4-Dinner-Symbol",
+  "es": "Icono de What's 4 Dinner",
+  "fr": "Icône de What's 4 Dinner",
+  "ja": "What's 4 Dinner のアイコン",
+  "pt": "Ícone do What's 4 Dinner"
+ },
+ "Still Staring at an Empty Plate? Spin Dinner": {
+  "de": "Starrst du immer noch auf einen leeren Teller? Dreh dein Abendessen",
+  "es": "¿Sigues mirando un plato vacío? Gira tu cena",
+  "fr": "Toujours devant une assiette vide ? Tirez votre dîner",
+  "ja": "まだ空っぽのお皿を見つめてる？夕食を回そう",
+  "pt": "Ainda olhando para um prato vazio? Gire o jantar"
+ },
+ "What's 4 Dinner spin dinner short": {
+  "de": "What's-4-Dinner-Short: Abendessen drehen",
+  "es": "Short de What's 4 Dinner: gira tu cena",
+  "fr": "Short What's 4 Dinner : tirez votre dîner",
+  "ja": "What's 4 Dinner の夕食を回すショート",
+  "pt": "Short do What's 4 Dinner: gire o jantar"
+ },
+ "Can't decide what's for dinner? Just spin": {
+  "de": "Keine Ahnung, was es zum Abendessen gibt? Einfach drehen",
+  "es": "¿No sabes qué cenar? Solo gira",
+  "fr": "Vous ne savez pas quoi manger ? Il suffit de tourner",
+  "ja": "夕食に迷ったら？回すだけ",
+  "pt": "Não sabe o que jantar? É só girar"
+ },
+ "What's 4 Dinner just spin short": {
+  "de": "What's-4-Dinner-Short: einfach drehen",
+  "es": "Short de What's 4 Dinner: solo gira",
+  "fr": "Short What's 4 Dinner : il suffit de tourner",
+  "ja": "What's 4 Dinner の「回すだけ」ショート",
+  "pt": "Short do What's 4 Dinner: é só girar"
+ },
+ "It's as easy as What's 4 Dinner!": {
+  "de": "So einfach wie What's 4 Dinner!",
+  "es": "¡Es tan fácil como What's 4 Dinner!",
+  "fr": "C'est aussi simple que What's 4 Dinner !",
+  "ja": "What's 4 Dinner ならこんなに簡単！",
+  "pt": "É tão fácil quanto What's 4 Dinner!"
+ },
+ "What's 4 Dinner easy short": {
+  "de": "What's-4-Dinner-Short: so einfach",
+  "es": "Short de What's 4 Dinner: así de fácil",
+  "fr": "Short What's 4 Dinner : aussi simple",
+  "ja": "What's 4 Dinner の「簡単」ショート",
+  "pt": "Short do What's 4 Dinner: tão fácil"
+ },
+ "Spin for dinner": {
+  "de": "Dreh dein Abendessen",
+  "es": "Gira para cenar",
+  "fr": "Tirez votre dîner",
+  "ja": "回して夕食を決める",
+  "pt": "Gire para o jantar"
+ },
+ "What's 4 Dinner — spin for dinner": {
+  "de": "What's 4 Dinner — dreh dein Abendessen",
+  "es": "What's 4 Dinner — gira para cenar",
+  "fr": "What's 4 Dinner — tirez votre dîner",
+  "ja": "What's 4 Dinner — 回して夕食を決める",
+  "pt": "What's 4 Dinner — gire para o jantar"
+ },
+ "Step-by-step recipes": {
+  "de": "Schritt-für-Schritt-Rezepte",
+  "es": "Recetas paso a paso",
+  "fr": "Recettes pas à pas",
+  "ja": "ステップごとのレシピ",
+  "pt": "Receitas passo a passo"
+ },
+ "What's 4 Dinner — step-by-step recipes": {
+  "de": "What's 4 Dinner — Schritt-für-Schritt-Rezepte",
+  "es": "What's 4 Dinner — recetas paso a paso",
+  "fr": "What's 4 Dinner — recettes pas à pas",
+  "ja": "What's 4 Dinner — ステップごとのレシピ",
+  "pt": "What's 4 Dinner — receitas passo a passo"
+ },
+ "Recent spins": {
+  "de": "Letzte Drehungen",
+  "es": "Giros recientes",
+  "fr": "Tirages récents",
+  "ja": "最近の結果",
+  "pt": "Giros recentes"
+ },
+ "What's 4 Dinner — recent spins": {
+  "de": "What's 4 Dinner — letzte Drehungen",
+  "es": "What's 4 Dinner — giros recientes",
+  "fr": "What's 4 Dinner — tirages récents",
+  "ja": "What's 4 Dinner — 最近の結果",
+  "pt": "What's 4 Dinner — giros recentes"
+ },
+ "Saved favorites": {
+  "de": "Gespeicherte Favoriten",
+  "es": "Favoritos guardados",
+  "fr": "Favoris enregistrés",
+  "ja": "保存したお気に入り",
+  "pt": "Favoritos salvos"
+ },
+ "What's 4 Dinner — saved favorites": {
+  "de": "What's 4 Dinner — gespeicherte Favoriten",
+  "es": "What's 4 Dinner — favoritos guardados",
+  "fr": "What's 4 Dinner — favoris enregistrés",
+  "ja": "What's 4 Dinner — 保存したお気に入り",
+  "pt": "What's 4 Dinner — favoritos salvos"
+ },
+ "Weekly meal plan": {
+  "de": "Wochenplan",
+  "es": "Plan semanal de comidas",
+  "fr": "Planning de repas hebdomadaire",
+  "ja": "週間献立",
+  "pt": "Plano semanal de refeições"
+ },
+ "What's 4 Dinner — weekly meal plan": {
+  "de": "What's 4 Dinner — Wochenplan",
+  "es": "What's 4 Dinner — plan semanal de comidas",
+  "fr": "What's 4 Dinner — planning de repas hebdomadaire",
+  "ja": "What's 4 Dinner — 週間献立",
+  "pt": "What's 4 Dinner — plano semanal de refeições"
+ },
+ "What's 4 Dinner — Culinary Passport": {
+  "de": "What's 4 Dinner — Culinary Passport",
+  "es": "What's 4 Dinner — Culinary Passport",
+  "fr": "What's 4 Dinner — Culinary Passport",
+  "ja": "What's 4 Dinner — Culinary Passport",
+  "pt": "What's 4 Dinner — Culinary Passport"
+ },
+ "Fork It icon": {
+  "de": "Fork-It-Symbol",
+  "es": "Icono de Fork It",
+  "fr": "Icône de Fork It",
+  "ja": "Fork It のアイコン",
+  "pt": "Ícone do Fork It"
+ },
+ "Don't think about dinner. Just Fork It.": {
+  "de": "Nicht über das Abendessen nachdenken. Einfach Fork It.",
+  "es": "No pienses en la cena. Simplemente Fork It.",
+  "fr": "Ne réfléchissez pas au dîner. Simplement Fork It.",
+  "ja": "夕食のことは考えずに。とにかく Fork It。",
+  "pt": "Não pense no jantar. Simplesmente Fork It."
+ },
+ "Fork It short thumbnail": {
+  "de": "Vorschaubild des Fork-It-Shorts",
+  "es": "Miniatura del short de Fork It",
+  "fr": "Vignette du short Fork It",
+  "ja": "Fork It ショートのサムネイル",
+  "pt": "Miniatura do short do Fork It"
+ },
+ "Pick a vibe": {
+  "de": "Wähle eine Stimmung",
+  "es": "Elige un estilo",
+  "fr": "Choisissez une ambiance",
+  "ja": "気分を選ぶ",
+  "pt": "Escolha um estilo"
+ },
+ "Fork It — pick a vibe": {
+  "de": "Fork It — wähle eine Stimmung",
+  "es": "Fork It — elige un estilo",
+  "fr": "Fork It — choisissez une ambiance",
+  "ja": "Fork It — 気分を選ぶ",
+  "pt": "Fork It — escolha um estilo"
+ },
+ "Your restaurant pick": {
+  "de": "Dein Restaurantvorschlag",
+  "es": "Tu restaurante elegido",
+  "fr": "Votre restaurant choisi",
+  "ja": "選ばれたレストラン",
+  "pt": "Seu restaurante escolhido"
+ },
+ "Fork It — restaurant pick": {
+  "de": "Fork It — Restaurantvorschlag",
+  "es": "Fork It — restaurante elegido",
+  "fr": "Fork It — restaurant choisi",
+  "ja": "Fork It — 選ばれたレストラン",
+  "pt": "Fork It — restaurante escolhido"
+ },
+ "Ratings, directions, delivery": {
+  "de": "Bewertungen, Wegbeschreibung, Lieferung",
+  "es": "Valoraciones, indicaciones, entrega",
+  "fr": "Notes, itinéraire, livraison",
+  "ja": "評価、経路案内、デリバリー",
+  "pt": "Avaliações, rotas, delivery"
+ },
+ "Fork It — ratings and directions": {
+  "de": "Fork It — Bewertungen und Wegbeschreibung",
+  "es": "Fork It — valoraciones e indicaciones",
+  "fr": "Fork It — notes et itinéraire",
+  "ja": "Fork It — 評価と経路案内",
+  "pt": "Fork It — avaliações e rotas"
+ },
+ "Fork history": {
+  "de": "Fork-Verlauf",
+  "es": "Historial de Fork",
+  "fr": "Historique Fork",
+  "ja": "Fork の履歴",
+  "pt": "Histórico de Fork"
+ },
+ "Fork It — history": {
+  "de": "Fork It — Verlauf",
+  "es": "Fork It — historial",
+  "fr": "Fork It — historique",
+  "ja": "Fork It — 履歴",
+  "pt": "Fork It — histórico"
+ },
+ "Filters and settings": {
+  "de": "Filter und Einstellungen",
+  "es": "Filtros y ajustes",
+  "fr": "Filtres et réglages",
+  "ja": "フィルターと設定",
+  "pt": "Filtros e configurações"
+ },
+ "Fork It — filters and settings": {
+  "de": "Fork It — Filter und Einstellungen",
+  "es": "Fork It — filtros y ajustes",
+  "fr": "Fork It — filtres et réglages",
+  "ja": "Fork It — フィルターと設定",
+  "pt": "Fork It — filtros e configurações"
+ },
+ "SensorFit icon": {
+  "de": "SensorFit-Symbol",
+  "es": "Icono de SensorFit",
+  "fr": "Icône de SensorFit",
+  "ja": "SensorFit のアイコン",
+  "pt": "Ícone do SensorFit"
+ },
+ "Hands-Free Push-Up Counter - SensorFit Auto Counts Every Rep": {
+  "de": "Freihändiger Liegestütz-Zähler – SensorFit zählt jede Wiederholung automatisch",
+  "es": "Contador de flexiones manos libres: SensorFit cuenta cada repetición automáticamente",
+  "fr": "Compteur de pompes mains libres – SensorFit compte chaque répétition automatiquement",
+  "ja": "ハンズフリーの腕立てカウンター - SensorFit がすべての回数を自動カウント",
+  "pt": "Contador de flexões com as mãos livres - o SensorFit conta cada repetição automaticamente"
+ },
+ "SensorFit hands-free counter short": {
+  "de": "SensorFit-Short: freihändiger Zähler",
+  "es": "Short de SensorFit: contador manos libres",
+  "fr": "Short SensorFit : compteur mains libres",
+  "ja": "SensorFit ハンズフリーカウンターのショート",
+  "pt": "Short do SensorFit: contador com as mãos livres"
+ },
+ "Stop Counting Reps in Your Head - Use This App": {
+  "de": "Hör auf, Wiederholungen im Kopf zu zählen – nutze diese App",
+  "es": "Deja de contar repeticiones mentalmente: usa esta app",
+  "fr": "Arrêtez de compter vos répétitions dans votre tête – utilisez cette app",
+  "ja": "回数を頭で数えるのはやめよう - このアプリを使おう",
+  "pt": "Pare de contar repetições de cabeça - use este app"
+ },
+ "SensorFit stop counting in your head short": {
+  "de": "SensorFit-Short: hör auf, im Kopf zu zählen",
+  "es": "Short de SensorFit: deja de contar mentalmente",
+  "fr": "Short SensorFit : arrêtez de compter dans votre tête",
+  "ja": "SensorFit「頭で数えるのはやめよう」ショート",
+  "pt": "Short do SensorFit: pare de contar de cabeça"
+ },
+ "Automatically count every rep": {
+  "de": "Jede Wiederholung automatisch zählen",
+  "es": "Cuenta cada repetición automáticamente",
+  "fr": "Comptez chaque répétition automatiquement",
+  "ja": "すべての回数を自動カウント",
+  "pt": "Conte cada repetição automaticamente"
+ },
+ "SensorFit — home and start": {
+  "de": "SensorFit — Startbildschirm",
+  "es": "SensorFit — inicio",
+  "fr": "SensorFit — accueil",
+  "ja": "SensorFit — ホームと開始",
+  "pt": "SensorFit — início"
+ },
+ "Set your goals": {
+  "de": "Setze deine Ziele",
+  "es": "Fija tus objetivos",
+  "fr": "Fixez vos objectifs",
+  "ja": "目標を設定",
+  "pt": "Defina suas metas"
+ },
+ "SensorFit — goals": {
+  "de": "SensorFit — Ziele",
+  "es": "SensorFit — objetivos",
+  "fr": "SensorFit — objectifs",
+  "ja": "SensorFit — 目標",
+  "pt": "SensorFit — metas"
+ },
+ "Stats and consistency": {
+  "de": "Statistiken und Beständigkeit",
+  "es": "Estadísticas y constancia",
+  "fr": "Statistiques et régularité",
+  "ja": "統計と継続",
+  "pt": "Estatísticas e constância"
+ },
+ "SensorFit — stats": {
+  "de": "SensorFit — Statistiken",
+  "es": "SensorFit — estadísticas",
+  "fr": "SensorFit — statistiques",
+  "ja": "SensorFit — 統計",
+  "pt": "SensorFit — estatísticas"
+ },
+ "Workout log": {
+  "de": "Trainingsprotokoll",
+  "es": "Registro de entrenamientos",
+  "fr": "Journal d'entraînement",
+  "ja": "ワークアウト記録",
+  "pt": "Registro de treinos"
+ },
+ "SensorFit — workout log": {
+  "de": "SensorFit — Trainingsprotokoll",
+  "es": "SensorFit — registro de entrenamientos",
+  "fr": "SensorFit — journal d'entraînement",
+  "ja": "SensorFit — ワークアウト記録",
+  "pt": "SensorFit — registro de treinos"
+ },
+ "Spectrum Sync icon": {
+  "de": "Spectrum-Sync-Symbol",
+  "es": "Icono de Spectrum Sync",
+  "fr": "Icône de Spectrum Sync",
+  "ja": "Spectrum Sync のアイコン",
+  "pt": "Ícone do Spectrum Sync"
+ },
+ "Spectrum Sync - Real-Time Communication &amp; Phrasing Coach": {
+  "de": "Spectrum Sync – Echtzeit-Coach für Kommunikation &amp; Formulierung",
+  "es": "Spectrum Sync: coach de comunicación y redacción en tiempo real",
+  "fr": "Spectrum Sync – Coach de communication &amp; de formulation en temps réel",
+  "ja": "Spectrum Sync - リアルタイムのコミュニケーション＆言い回しコーチ",
+  "pt": "Spectrum Sync - Coach de comunicação e escrita em tempo real"
+ },
+ "Spectrum Sync official video thumbnail": {
+  "de": "Vorschaubild des offiziellen Spectrum-Sync-Videos",
+  "es": "Miniatura del vídeo oficial de Spectrum Sync",
+  "fr": "Vignette de la vidéo officielle de Spectrum Sync",
+  "ja": "Spectrum Sync 公式動画のサムネイル",
+  "pt": "Miniatura do vídeo oficial do Spectrum Sync"
+ },
+ "Social anxiety over texting? Let's fix that. | Spectrum Sync": {
+  "de": "Soziale Angst beim Schreiben? Lass uns das ändern. | Spectrum Sync",
+  "es": "¿Ansiedad social al escribir mensajes? Vamos a solucionarlo. | Spectrum Sync",
+  "fr": "Anxiété sociale à l'écrit ? On va arranger ça. | Spectrum Sync",
+  "ja": "メッセージを送るのが不安？解決しましょう。 | Spectrum Sync",
+  "pt": "Ansiedade social ao mandar mensagens? Vamos resolver isso. | Spectrum Sync"
+ },
+ "Spectrum Sync texting short thumbnail": {
+  "de": "Vorschaubild des Spectrum-Sync-Shorts zum Schreiben",
+  "es": "Miniatura del short de Spectrum Sync sobre mensajes",
+  "fr": "Vignette du short Spectrum Sync sur les messages",
+  "ja": "Spectrum Sync メッセージのショートのサムネイル",
+  "pt": "Miniatura do short do Spectrum Sync sobre mensagens"
+ },
+ "Previous Android screenshot": {
+  "de": "Vorheriger Android-Screenshot",
+  "es": "Captura anterior de Android",
+  "fr": "Capture Android précédente",
+  "ja": "前の Android スクリーンショット",
+  "pt": "Captura anterior do Android"
+ },
+ "Know before you send": {
+  "de": "Wissen, bevor du sendest",
+  "es": "Sábelo antes de enviar",
+  "fr": "Sachez-le avant d'envoyer",
+  "ja": "送信する前にわかる",
+  "pt": "Saiba antes de enviar"
+ },
+ "Spectrum Sync Android — know before you send": {
+  "de": "Spectrum Sync Android — wissen, bevor du sendest",
+  "es": "Spectrum Sync Android — sábelo antes de enviar",
+  "fr": "Spectrum Sync Android — sachez-le avant d'envoyer",
+  "ja": "Spectrum Sync Android — 送信する前にわかる",
+  "pt": "Spectrum Sync Android — saiba antes de enviar"
+ },
+ "Catch tone while you type": {
+  "de": "Tonfall beim Tippen erkennen",
+  "es": "Detecta el tono mientras escribes",
+  "fr": "Repérez le ton pendant que vous tapez",
+  "ja": "入力しながらトーンを確認",
+  "pt": "Perceba o tom enquanto digita"
+ },
+ "Spectrum Sync Android — catch tone while you type": {
+  "de": "Spectrum Sync Android — Tonfall beim Tippen erkennen",
+  "es": "Spectrum Sync Android — detecta el tono mientras escribes",
+  "fr": "Spectrum Sync Android — repérez le ton pendant que vous tapez",
+  "ja": "Spectrum Sync Android — 入力しながらトーンを確認",
+  "pt": "Spectrum Sync Android — perceba o tom enquanto digita"
+ },
+ "Privacy-first setup": {
+  "de": "Einrichtung mit Datenschutz zuerst",
+  "es": "Configuración que prioriza la privacidad",
+  "fr": "Configuration axée sur la confidentialité",
+  "ja": "プライバシー優先の設定",
+  "pt": "Configuração que prioriza a privacidade"
+ },
+ "Spectrum Sync Android — privacy-first setup": {
+  "de": "Spectrum Sync Android — Einrichtung mit Datenschutz zuerst",
+  "es": "Spectrum Sync Android — configuración que prioriza la privacidad",
+  "fr": "Spectrum Sync Android — configuration axée sur la confidentialité",
+  "ja": "Spectrum Sync Android — プライバシー優先の設定",
+  "pt": "Spectrum Sync Android — configuração que prioriza a privacidade"
+ },
+ "Customize your coach": {
+  "de": "Passe deinen Coach an",
+  "es": "Personaliza tu coach",
+  "fr": "Personnalisez votre coach",
+  "ja": "コーチをカスタマイズ",
+  "pt": "Personalize seu coach"
+ },
+ "Spectrum Sync Android — customize your coach": {
+  "de": "Spectrum Sync Android — passe deinen Coach an",
+  "es": "Spectrum Sync Android — personaliza tu coach",
+  "fr": "Spectrum Sync Android — personnalisez votre coach",
+  "ja": "Spectrum Sync Android — コーチをカスタマイズ",
+  "pt": "Spectrum Sync Android — personalize seu coach"
+ },
+ "Next Android screenshot": {
+  "de": "Nächster Android-Screenshot",
+  "es": "Captura siguiente de Android",
+  "fr": "Capture Android suivante",
+  "ja": "次の Android スクリーンショット",
+  "pt": "Próxima captura do Android"
+ },
+ "Previous iOS screenshot": {
+  "de": "Vorheriger iOS-Screenshot",
+  "es": "Captura anterior de iOS",
+  "fr": "Capture iOS précédente",
+  "ja": "前の iOS スクリーンショット",
+  "pt": "Captura anterior do iOS"
+ },
+ "Tone pill above the keyboard": {
+  "de": "Tonfall-Pille über der Tastatur",
+  "es": "Píldora de tono encima del teclado",
+  "fr": "Pastille de ton au-dessus du clavier",
+  "ja": "キーボードの上のトーン表示",
+  "pt": "Pílula de tom acima do teclado"
+ },
+ "Spectrum Sync iOS — tone pill": {
+  "de": "Spectrum Sync iOS — Tonfall-Pille",
+  "es": "Spectrum Sync iOS — píldora de tono",
+  "fr": "Spectrum Sync iOS — pastille de ton",
+  "ja": "Spectrum Sync iOS — トーン表示",
+  "pt": "Spectrum Sync iOS — pílula de tom"
+ },
+ "Rewrite suggestions": {
+  "de": "Umformulierungsvorschläge",
+  "es": "Sugerencias de reescritura",
+  "fr": "Suggestions de reformulation",
+  "ja": "書き換えの提案",
+  "pt": "Sugestões de reescrita"
+ },
+ "Spectrum Sync iOS — rewrites": {
+  "de": "Spectrum Sync iOS — Umformulierungen",
+  "es": "Spectrum Sync iOS — reescrituras",
+  "fr": "Spectrum Sync iOS — reformulations",
+  "ja": "Spectrum Sync iOS — 書き換え",
+  "pt": "Spectrum Sync iOS — reescritas"
+ },
+ "Keyboard is ready": {
+  "de": "Tastatur ist bereit",
+  "es": "El teclado está listo",
+  "fr": "Le clavier est prêt",
+  "ja": "キーボードの準備完了",
+  "pt": "O teclado está pronto"
+ },
+ "Spectrum Sync iOS — keyboard ready": {
+  "de": "Spectrum Sync iOS — Tastatur bereit",
+  "es": "Spectrum Sync iOS — teclado listo",
+  "fr": "Spectrum Sync iOS — clavier prêt",
+  "ja": "Spectrum Sync iOS — キーボード準備完了",
+  "pt": "Spectrum Sync iOS — teclado pronto"
+ },
+ "Spectrum Sync iOS — customize": {
+  "de": "Spectrum Sync iOS — anpassen",
+  "es": "Spectrum Sync iOS — personalizar",
+  "fr": "Spectrum Sync iOS — personnalisation",
+  "ja": "Spectrum Sync iOS — カスタマイズ",
+  "pt": "Spectrum Sync iOS — personalizar"
+ },
+ "Learning": {
+  "de": "Lernen",
+  "es": "Aprendizaje",
+  "fr": "Apprentissage",
+  "ja": "学習",
+  "pt": "Aprendizado"
+ },
+ "Spectrum Sync iOS — learning": {
+  "de": "Spectrum Sync iOS — Lernen",
+  "es": "Spectrum Sync iOS — aprendizaje",
+  "fr": "Spectrum Sync iOS — apprentissage",
+  "ja": "Spectrum Sync iOS — 学習",
+  "pt": "Spectrum Sync iOS — aprendizado"
+ },
+ "Spectrum Sync iOS — premium": {
+  "de": "Spectrum Sync iOS — Premium",
+  "es": "Spectrum Sync iOS — premium",
+  "fr": "Spectrum Sync iOS — premium",
+  "ja": "Spectrum Sync iOS — プレミアム",
+  "pt": "Spectrum Sync iOS — premium"
+ },
+ "Next iOS screenshot": {
+  "de": "Nächster iOS-Screenshot",
+  "es": "Captura siguiente de iOS",
+  "fr": "Capture iOS suivante",
+  "ja": "次の iOS スクリーンショット",
+  "pt": "Próxima captura do iOS"
+ },
+ "StimPad icon": {
+  "de": "StimPad-Symbol",
+  "es": "Icono de StimPad",
+  "fr": "Icône de StimPad",
+  "ja": "StimPad のアイコン",
+  "pt": "Ícone do StimPad"
+ },
+ "Feel every sound": {
+  "de": "Fühle jeden Klang",
+  "es": "Siente cada sonido",
+  "fr": "Ressentez chaque son",
+  "ja": "すべての音を感じよう",
+  "pt": "Sinta cada som"
+ },
+ "StimPad — feel every sound": {
+  "de": "StimPad — fühle jeden Klang",
+  "es": "StimPad — siente cada sonido",
+  "fr": "StimPad — ressentez chaque son",
+  "ja": "StimPad — すべての音を感じよう",
+  "pt": "StimPad — sinta cada som"
+ },
+ "Instant calm": {
+  "de": "Sofortige Ruhe",
+  "es": "Calma al instante",
+  "fr": "Calme instantané",
+  "ja": "すぐに落ち着く",
+  "pt": "Calma instantânea"
+ },
+ "StimPad — instant calm": {
+  "de": "StimPad — sofortige Ruhe",
+  "es": "StimPad — calma al instante",
+  "fr": "StimPad — calme instantané",
+  "ja": "StimPad — すぐに落ち着く",
+  "pt": "StimPad — calma instantânea"
+ },
+ "Find your sound": {
+  "de": "Finde deinen Klang",
+  "es": "Encuentra tu sonido",
+  "fr": "Trouvez votre son",
+  "ja": "自分の音を見つけよう",
+  "pt": "Encontre seu som"
+ },
+ "StimPad — find your sound": {
+  "de": "StimPad — finde deinen Klang",
+  "es": "StimPad — encuentra tu sonido",
+  "fr": "StimPad — trouvez votre son",
+  "ja": "StimPad — 自分の音を見つけよう",
+  "pt": "StimPad — encontre seu som"
+ },
+ "Save your favorites": {
+  "de": "Speichere deine Favoriten",
+  "es": "Guarda tus favoritos",
+  "fr": "Enregistrez vos favoris",
+  "ja": "お気に入りを保存",
+  "pt": "Salve seus favoritos"
+ },
+ "StimPad — save your favorites": {
+  "de": "StimPad — speichere deine Favoriten",
+  "es": "StimPad — guarda tus favoritos",
+  "fr": "StimPad — enregistrez vos favoris",
+  "ja": "StimPad — お気に入りを保存",
+  "pt": "StimPad — salve seus favoritos"
+ },
+ "Made to feel good": {
+  "de": "Gemacht, um sich gut anzufühlen",
+  "es": "Hecho para sentirse bien",
+  "fr": "Conçu pour faire du bien",
+  "ja": "心地よさのために",
+  "pt": "Feito para fazer bem"
+ },
+ "StimPad — made to feel good": {
+  "de": "StimPad — gemacht, um sich gut anzufühlen",
+  "es": "StimPad — hecho para sentirse bien",
+  "fr": "StimPad — conçu pour faire du bien",
+  "ja": "StimPad — 心地よさのために",
+  "pt": "StimPad — feito para fazer bem"
+ },
+ "Unlock everything": {
+  "de": "Alles freischalten",
+  "es": "Desbloquéalo todo",
+  "fr": "Tout débloquer",
+  "ja": "すべて解放",
+  "pt": "Desbloqueie tudo"
+ },
+ "StimPad — unlock everything": {
+  "de": "StimPad — alles freischalten",
+  "es": "StimPad — desbloquéalo todo",
+  "fr": "StimPad — tout débloquer",
+  "ja": "StimPad — すべて解放",
+  "pt": "StimPad — desbloqueie tudo"
+ },
+ "Taptico icon": {
+  "de": "Taptico-Symbol",
+  "es": "Icono de Taptico",
+  "fr": "Icône de Taptico",
+  "ja": "Taptico のアイコン",
+  "pt": "Ícone do Taptico"
+ },
+ "Real haptic fidget toys on iPhone — Metal clicks, no ads": {
+  "de": "Echte haptische Fidget-Toys auf dem iPhone — Metall-Klicks, keine Werbung",
+  "es": "Fidget toys hápticos reales en iPhone — clics metálicos, sin anuncios",
+  "fr": "De vrais fidget toys haptiques sur iPhone — clics métalliques, sans pub",
+  "ja": "iPhone で楽しむ本物の触覚フィジェットトイ — 金属のクリック音、広告なし",
+  "pt": "Fidget toys hápticos de verdade no iPhone — cliques metálicos, sem anúncios"
+ },
+ "Taptico haptic fidget toys short": {
+  "de": "Taptico-Short: haptische Fidget-Toys",
+  "es": "Short de Taptico: fidget toys hápticos",
+  "fr": "Short Taptico : fidget toys haptiques",
+  "ja": "Taptico 触覚フィジェットトイのショート",
+  "pt": "Short do Taptico: fidget toys hápticos"
+ },
+ "Haptic fidgets": {
+  "de": "Haptische Fidgets",
+  "es": "Fidgets hápticos",
+  "fr": "Fidgets haptiques",
+  "ja": "触覚フィジェット",
+  "pt": "Fidgets hápticos"
+ },
+ "Taptico — haptic fidgets": {
+  "de": "Taptico — haptische Fidgets",
+  "es": "Taptico — fidgets hápticos",
+  "fr": "Taptico — fidgets haptiques",
+  "ja": "Taptico — 触覚フィジェット",
+  "pt": "Taptico — fidgets hápticos"
+ },
+ "ASMR pops": {
+  "de": "ASMR-Plopps",
+  "es": "Pops ASMR",
+  "fr": "Pops ASMR",
+  "ja": "ASMR ポップ",
+  "pt": "Pops ASMR"
+ },
+ "Taptico — ASMR pops": {
+  "de": "Taptico — ASMR-Plopps",
+  "es": "Taptico — pops ASMR",
+  "fr": "Taptico — pops ASMR",
+  "ja": "Taptico — ASMR ポップ",
+  "pt": "Taptico — pops ASMR"
+ },
+ "Desk focus": {
+  "de": "Fokus am Schreibtisch",
+  "es": "Concentración en el escritorio",
+  "fr": "Concentration au bureau",
+  "ja": "デスクで集中",
+  "pt": "Foco na mesa"
+ },
+ "Taptico — desk focus": {
+  "de": "Taptico — Fokus am Schreibtisch",
+  "es": "Taptico — concentración en el escritorio",
+  "fr": "Taptico — concentration au bureau",
+  "ja": "Taptico — デスクで集中",
+  "pt": "Taptico — foco na mesa"
+ },
+ "Spin and feel": {
+  "de": "Drehen und fühlen",
+  "es": "Gira y siente",
+  "fr": "Tournez et ressentez",
+  "ja": "回して感じる",
+  "pt": "Gire e sinta"
+ },
+ "Taptico — spin and feel": {
+  "de": "Taptico — drehen und fühlen",
+  "es": "Taptico — gira y siente",
+  "fr": "Taptico — tournez et ressentez",
+  "ja": "Taptico — 回して感じる",
+  "pt": "Taptico — gire e sinta"
+ },
+ "Zip and fold": {
+  "de": "Ziehen und falten",
+  "es": "Cremallera y pliegue",
+  "fr": "Fermeture éclair et pliage",
+  "ja": "ジッパーと折りたたみ",
+  "pt": "Zíper e dobra"
+ },
+ "Taptico — zip and fold": {
+  "de": "Taptico — ziehen und falten",
+  "es": "Taptico — cremallera y pliegue",
+  "fr": "Taptico — fermeture éclair et pliage",
+  "ja": "Taptico — ジッパーと折りたたみ",
+  "pt": "Taptico — zíper e dobra"
+ },
+ "Three free": {
+  "de": "Drei kostenlos",
+  "es": "Tres gratis",
+  "fr": "Trois gratuits",
+  "ja": "3つ無料",
+  "pt": "Três grátis"
+ },
+ "Taptico — three free": {
+  "de": "Taptico — drei kostenlos",
+  "es": "Taptico — tres gratis",
+  "fr": "Taptico — trois gratuits",
+  "ja": "Taptico — 3つ無料",
+  "pt": "Taptico — três grátis"
+ },
+ "Lifetime unlock": {
+  "de": "Freischaltung auf Lebenszeit",
+  "es": "Desbloqueo de por vida",
+  "fr": "Déblocage à vie",
+  "ja": "永久アンロック",
+  "pt": "Desbloqueio vitalício"
+ },
+ "Taptico — lifetime unlock": {
+  "de": "Taptico — Freischaltung auf Lebenszeit",
+  "es": "Taptico — desbloqueo de por vida",
+  "fr": "Taptico — déblocage à vie",
+  "ja": "Taptico — 永久アンロック",
+  "pt": "Taptico — desbloqueio vitalício"
+ },
+ "Oil Due icon": {
+  "de": "Oil-Due-Symbol",
+  "es": "Icono de Oil Due",
+  "fr": "Icône d'Oil Due",
+  "ja": "Oil Due のアイコン",
+  "pt": "Ícone do Oil Due"
+ },
+ "See what's overdue": {
+  "de": "Sieh, was überfällig ist",
+  "es": "Mira qué está vencido",
+  "fr": "Voyez ce qui est en retard",
+  "ja": "期限切れを確認",
+  "pt": "Veja o que está atrasado"
+ },
+ "Oil Due — garage, see what's overdue": {
+  "de": "Oil Due — Garage, sieh, was überfällig ist",
+  "es": "Oil Due — garaje, mira qué está vencido",
+  "fr": "Oil Due — garage, voyez ce qui est en retard",
+  "ja": "Oil Due — ガレージで期限切れを確認",
+  "pt": "Oil Due — garagem, veja o que está atrasado"
+ },
+ "Log it and remind": {
+  "de": "Eintragen und erinnern",
+  "es": "Regístralo y recibe un aviso",
+  "fr": "Notez-le et programmez un rappel",
+  "ja": "記録してリマインド",
+  "pt": "Registre e receba lembretes"
+ },
+ "Oil Due — log a service and remind": {
+  "de": "Oil Due — Wartung eintragen und erinnern",
+  "es": "Oil Due — registra un mantenimiento y recibe un aviso",
+  "fr": "Oil Due — notez un entretien et programmez un rappel",
+  "ja": "Oil Due — 整備を記録してリマインド",
+  "pt": "Oil Due — registre uma manutenção e receba lembretes"
+ },
+ "Service history": {
+  "de": "Wartungsverlauf",
+  "es": "Historial de mantenimiento",
+  "fr": "Historique d'entretien",
+  "ja": "整備履歴",
+  "pt": "Histórico de manutenção"
+ },
+ "Oil Due — service history": {
+  "de": "Oil Due — Wartungsverlauf",
+  "es": "Oil Due — historial de mantenimiento",
+  "fr": "Oil Due — historique d'entretien",
+  "ja": "Oil Due — 整備履歴",
+  "pt": "Oil Due — histórico de manutenção"
+ },
+ "Clickety icon": {
+  "de": "Clickety-Symbol",
+  "es": "Icono de Clickety",
+  "fr": "Icône de Clickety",
+  "ja": "Clickety のアイコン",
+  "pt": "Ícone do Clickety"
+ },
+ "SewLens icon": {
+  "de": "SewLens-Symbol",
+  "es": "Icono de SewLens",
+  "fr": "Icône de SewLens",
+  "ja": "SewLens のアイコン",
+  "pt": "Ícone do SewLens"
+ },
+ "Start with a garment photo": {
+  "de": "Beginne mit einem Foto des Kleidungsstücks",
+  "es": "Empieza con una foto de la prenda",
+  "fr": "Commencez par une photo du vêtement",
+  "ja": "服の写真から始める",
+  "pt": "Comece com a foto de uma peça"
+ },
+ "SewLens home screen: make a pattern from a garment photo": {
+  "de": "SewLens-Startbildschirm: Schnittmuster aus einem Foto erstellen",
+  "es": "Pantalla de inicio de SewLens: crea un patrón a partir de la foto de una prenda",
+  "fr": "Écran d'accueil de SewLens : créer un patron à partir de la photo d'un vêtement",
+  "ja": "SewLens のホーム画面：服の写真から型紙を作る",
+  "pt": "Tela inicial do SewLens: crie um molde a partir da foto de uma peça de roupa"
+ },
+ "Pick the matching design": {
+  "de": "Wähle das passende Design",
+  "es": "Elige el diseño correspondiente",
+  "fr": "Choisissez le modèle correspondant",
+  "ja": "合うデザインを選ぶ",
+  "pt": "Escolha o modelo correspondente"
+ },
+ "SewLens design list, with Aaron A-Shirt selected": {
+  "de": "SewLens-Designliste mit ausgewähltem Aaron A-Shirt",
+  "es": "Lista de diseños de SewLens con Aaron A-Shirt seleccionado",
+  "fr": "Liste des modèles SewLens, avec Aaron A-Shirt sélectionné",
+  "ja": "Aaron A-Shirt が選択された SewLens のデザイン一覧",
+  "pt": "Lista de modelos do SewLens, com Aaron A-Shirt selecionado"
+ },
+ "Measure once": {
+  "de": "Einmal messen",
+  "es": "Mide una vez",
+  "fr": "Mesurez une fois",
+  "ja": "一度だけ採寸",
+  "pt": "Meça uma vez"
+ },
+ "SewLens measurement step for chest circumference": {
+  "de": "SewLens-Messschritt für den Brustumfang",
+  "es": "Paso de medición de SewLens para el contorno de pecho",
+  "fr": "Étape de mesure SewLens pour le tour de poitrine",
+  "ja": "胸囲を測る SewLens の採寸ステップ",
+  "pt": "Etapa de medição do SewLens para a circunferência do peito"
+ },
+ "Preview the pattern": {
+  "de": "Schnittmuster-Vorschau",
+  "es": "Vista previa del patrón",
+  "fr": "Aperçu du patron",
+  "ja": "型紙をプレビュー",
+  "pt": "Prévia do molde"
+ },
+ "SewLens pattern preview for an Aaron A-Shirt, with pieces and fabric needed": {
+  "de": "SewLens-Vorschau eines Schnittmusters für ein Aaron A-Shirt mit Teilen und Stoffbedarf",
+  "es": "Vista previa de SewLens de un patrón de Aaron A-Shirt, con piezas y tela necesaria",
+  "fr": "Aperçu SewLens d'un patron d'Aaron A-Shirt, avec les pièces et le tissu nécessaire",
+  "ja": "パーツと必要な布地が表示された Aaron A-Shirt の SewLens 型紙プレビュー",
+  "pt": "Prévia do SewLens de um molde de Aaron A-Shirt, com peças e tecido necessário"
+ },
+ "Paper and fabric": {
+  "de": "Papier und Stoff",
+  "es": "Papel y tela",
+  "fr": "Papier et tissu",
+  "ja": "用紙と布地",
+  "pt": "Papel e tecido"
+ },
+ "SewLens pattern details: paper size, fabric, and next steps": {
+  "de": "SewLens-Schnittmusterdetails: Papierformat, Stoff und nächste Schritte",
+  "es": "Detalles del patrón de SewLens: tamaño de papel, tela y siguientes pasos",
+  "fr": "Détails du patron SewLens : format de papier, tissu et étapes suivantes",
+  "ja": "SewLens の型紙詳細：用紙サイズ、布地、次のステップ",
+  "pt": "Detalhes do molde no SewLens: tamanho do papel, tecido e próximos passos"
+ },
+ "Units, paper, and credits": {
+  "de": "Einheiten, Papier und Guthaben",
+  "es": "Unidades, papel y créditos",
+  "fr": "Unités, papier et crédits",
+  "ja": "単位、用紙、クレジット",
+  "pt": "Unidades, papel e créditos"
+ },
+ "SewLens settings for language, units, paper size, and pattern credits": {
+  "de": "SewLens-Einstellungen für Sprache, Einheiten, Papierformat und Schnittmuster-Guthaben",
+  "es": "Ajustes de SewLens de idioma, unidades, tamaño de papel y créditos de patrones",
+  "fr": "Réglages SewLens de langue, unités, format de papier et crédits de patrons",
+  "ja": "言語、単位、用紙サイズ、型紙クレジットの SewLens 設定",
+  "pt": "Configurações do SewLens de idioma, unidades, tamanho do papel e créditos de moldes"
+ },
+ "OrehRuoy on X": {
+  "de": "OrehRuoy auf X",
+  "es": "OrehRuoy en X",
+  "fr": "OrehRuoy sur X",
+  "ja": "X の OrehRuoy",
+  "pt": "OrehRuoy no X"
+ },
+ "OrehRuoy on Facebook": {
+  "de": "OrehRuoy auf Facebook",
+  "es": "OrehRuoy en Facebook",
+  "fr": "OrehRuoy sur Facebook",
+  "ja": "Facebook の OrehRuoy",
+  "pt": "OrehRuoy no Facebook"
+ },
+ "OrehRuoy on Instagram": {
+  "de": "OrehRuoy auf Instagram",
+  "es": "OrehRuoy en Instagram",
+  "fr": "OrehRuoy sur Instagram",
+  "ja": "Instagram の OrehRuoy",
+  "pt": "OrehRuoy no Instagram"
+ },
+ "Screenshot preview": {
+  "de": "Screenshot-Vorschau",
+  "es": "Vista previa de captura",
+  "fr": "Aperçu de la capture",
+  "ja": "スクリーンショットのプレビュー",
+  "pt": "Prévia da captura"
+ },
+ "Close preview": {
+  "de": "Vorschau schließen",
+  "es": "Cerrar vista previa",
+  "fr": "Fermer l'aperçu",
+  "ja": "プレビューを閉じる",
+  "pt": "Fechar prévia"
+ },
+ "Cranklings: Wind-Up Arena | OrehRuoy": {
+  "de": "Cranklings: Wind-Up Arena | OrehRuoy",
+  "es": "Cranklings: Wind-Up Arena | OrehRuoy",
+  "fr": "Cranklings: Wind-Up Arena | OrehRuoy",
+  "ja": "Cranklings: Wind-Up Arena | OrehRuoy",
+  "pt": "Cranklings: Wind-Up Arena | OrehRuoy"
+ },
+ "Support": {
+  "de": "Support",
+  "es": "Soporte",
+  "fr": "Assistance",
+  "ja": "サポート",
+  "pt": "Suporte"
+ },
+ "Cranklings: Wind-Up Arena is a landscape arena game built around one simple move: drag, wind up, launch! Drag a monster card from your dock onto the arena, pick your lane, hold to wind up your monster, and launch it toward the opponent's end line to score.": {
+  "de": "Cranklings: Wind-Up Arena ist ein Arena-Spiel im Querformat mit einer einfachen Bewegung: ziehen, aufziehen, loslassen! Ziehe eine Monsterkarte aus deinem Dock auf die Arena, wähle deine Spur, halte gedrückt, um dein Monster aufzuziehen, und schleudere es zur Grundlinie des Gegners, um zu punkten.",
+  "es": "Cranklings: Wind-Up Arena es un juego de arena en horizontal basado en un movimiento muy sencillo: ¡arrastra, da cuerda y lanza! Arrastra una carta de monstruo desde tu banquillo hasta la arena, elige tu carril, mantén pulsado para darle cuerda a tu monstruo y lánzalo hacia la línea de fondo del rival para anotar.",
+  "fr": "Cranklings: Wind-Up Arena est un jeu d'arène en mode paysage qui repose sur un geste tout simple : glissez, remontez, lancez ! Glissez une carte de monstre depuis votre réserve sur l'arène, choisissez votre couloir, maintenez pour remonter votre monstre et lancez-le vers la ligne de fond adverse pour marquer.",
+  "ja": "Cranklings: Wind-Up Arena は、ドラッグして、巻き上げて、発射する、というシンプルな操作が軸の横画面アリーナゲームです。控えのモンスターカードをアリーナにドラッグし、レーンを選び、長押しでモンスターを巻き上げ、相手のエンドラインへ向けて発射して得点します。",
+  "pt": "Cranklings: Wind-Up Arena é um jogo de arena na horizontal baseado em um movimento simples: arraste, dê corda, lance! Arraste uma carta de monstro do seu banco para a arena, escolha sua pista, segure para dar corda no seu monstro e lance-o em direção à linha de fundo do adversário para marcar."
+ },
+ "Android: Coming Soon &mdash; currently in testing": {
+  "de": "Android: Demnächst &mdash; derzeit in der Testphase",
+  "es": "Android: próximamente &mdash; actualmente en pruebas",
+  "fr": "Android : bientôt disponible &mdash; actuellement en test",
+  "ja": "Android：近日公開 &mdash; 現在テスト中",
+  "pt": "Android: em breve &mdash; atualmente em testes"
+ },
+ "How to play": {
+  "de": "So wird gespielt",
+  "es": "Cómo jugar",
+  "fr": "Comment jouer",
+  "ja": "遊び方",
+  "pt": "Como jogar"
+ },
+ "Drag a monster card from your dock onto the arena.": {
+  "de": "Ziehe eine Monsterkarte aus deinem Dock auf die Arena.",
+  "es": "Arrastra una carta de monstruo desde tu banquillo hasta la arena.",
+  "fr": "Glissez une carte de monstre depuis votre réserve sur l'arène.",
+  "ja": "控えのモンスターカードをアリーナにドラッグします。",
+  "pt": "Arraste uma carta de monstro do seu banco para a arena."
+ },
+ "Move up or down to pick your lane.": {
+  "de": "Bewege dich nach oben oder unten, um deine Spur zu wählen.",
+  "es": "Muévete arriba o abajo para elegir tu carril.",
+  "fr": "Déplacez-vous vers le haut ou le bas pour choisir votre couloir.",
+  "ja": "上下に動かしてレーンを選びます。",
+  "pt": "Mova para cima ou para baixo para escolher sua pista."
+ },
+ "Hold to wind up your monster. The longer you hold, the stronger the launch.": {
+  "de": "Halte gedrückt, um dein Monster aufzuziehen. Je länger du hältst, desto stärker der Start.",
+  "es": "Mantén pulsado para darle cuerda a tu monstruo. Cuanto más tiempo mantengas, más fuerte será el lanzamiento.",
+  "fr": "Maintenez pour remonter votre monstre. Plus vous maintenez, plus le lancer est puissant.",
+  "ja": "長押しでモンスターを巻き上げます。長く押すほど、発射が強くなります。",
+  "pt": "Segure para dar corda no seu monstro. Quanto mais tempo segurar, mais forte será o lançamento."
+ },
+ "Hold past a full wind-up for a golden Overcharge and a burst of speed.": {
+  "de": "Halte über das volle Aufziehen hinaus für eine goldene Überladung und einen Temposchub.",
+  "es": "Mantén pulsado más allá de la cuerda completa para conseguir una Sobrecarga dorada y un impulso de velocidad.",
+  "fr": "Maintenez au-delà du remontage complet pour une Surcharge dorée et un regain de vitesse.",
+  "ja": "フル巻き上げを超えて押し続けると、金色のオーバーチャージでスピードが上がります。",
+  "pt": "Segure além da corda completa para uma Sobrecarga dourada e um impulso de velocidade."
+ },
+ "Score when your monster crosses the opponent's end line. Tired monsters can still score if you push them across.": {
+  "de": "Du punktest, wenn dein Monster die Grundlinie des Gegners überquert. Müde Monster können trotzdem punkten, wenn du sie hinüberschiebst.",
+  "es": "Anotas cuando tu monstruo cruza la línea de fondo del rival. Los monstruos cansados aún pueden anotar si los empujas hasta cruzarla.",
+  "fr": "Vous marquez quand votre monstre franchit la ligne de fond adverse. Les monstres fatigués peuvent encore marquer si vous les poussez de l'autre côté.",
+  "ja": "モンスターが相手のエンドラインを越えると得点です。疲れたモンスターも、押し込めば得点できます。",
+  "pt": "Você marca quando seu monstro cruza a linha de fundo do adversário. Monstros cansados ainda podem marcar se você empurrá-los para o outro lado."
+ },
+ "Every monster costs Gear Energy, which refills on its own, so time your launches.": {
+  "de": "Jedes Monster kostet Gear Energy, die sich von selbst auffüllt — plane deine Starts also gut.",
+  "es": "Cada monstruo cuesta Gear Energy, que se recarga sola, así que elige bien el momento de tus lanzamientos.",
+  "fr": "Chaque monstre coûte de la Gear Energy, qui se recharge toute seule : choisissez bien le moment de vos lancers.",
+  "ja": "モンスターを出すたびに Gear Energy を消費します。エネルギーは自動で回復するので、発射のタイミングを考えましょう。",
+  "pt": "Cada monstro custa Gear Energy, que se recarrega sozinha, então escolha bem o momento dos seus lançamentos."
+ },
+ "What's in the game": {
+  "de": "Das steckt im Spiel",
+  "es": "Qué incluye el juego",
+  "fr": "Contenu du jeu",
+  "ja": "ゲームの内容",
+  "pt": "O que tem no jogo"
+ },
+ "12 monsters, each with its own trick": {
+  "de": "12 Monster, jedes mit eigenem Trick",
+  "es": "12 monstruos, cada uno con su propio truco",
+  "fr": "12 monstres, chacun avec son propre tour",
+  "ja": "それぞれに得意技がある12体のモンスター",
+  "pt": "12 monstros, cada um com seu próprio truque"
+ },
+ "Collect wind-up monsters from the speedy Zipbug and the armored Bouldoze to Beamzilla's piercing beam, Spookull's scary Boo and Boomlet's big kaboom. Runners, tanks, blasters, supports, tricksters and brawlers each play differently.": {
+  "de": "Sammle Aufzieh-Monster vom flinken Zipbug und dem gepanzerten Bouldoze bis zu Beamzillas durchdringendem Strahl, Spookulls gruseligem Buh und Boomlets großem Kabumm. Läufer, Tanks, Schützen, Unterstützer, Trickser und Raufbolde spielen sich alle unterschiedlich.",
+  "es": "Colecciona monstruos de cuerda, desde el veloz Zipbug y el blindado Bouldoze hasta el rayo perforante de Beamzilla, el terrorífico Bu de Spookull y el gran bum de Boomlet. Corredores, tanques, tiradores, apoyos, tramposos y luchadores juegan de forma distinta.",
+  "fr": "Collectionnez des monstres à remontoir, du rapide Zipbug et du blindé Bouldoze au rayon perforant de Beamzilla, en passant par le terrifiant Bouh de Spookull et le gros boum de Boomlet. Coureurs, tanks, tireurs, soutiens, filous et bagarreurs se jouent tous différemment.",
+  "ja": "すばやい Zipbug や装甲の Bouldoze から、Beamzilla の貫通ビーム、Spookull の怖い「バーッ」、Boomlet の大爆発まで、巻き上げモンスターを集めましょう。ランナー、タンク、ブラスター、サポート、トリックスター、ブロウラーは、それぞれ戦い方が異なります。",
+  "pt": "Colecione monstros de corda, do veloz Zipbug e do blindado Bouldoze ao raio perfurante do Beamzilla, ao assustador Bu do Spookull e ao grande bum do Boomlet. Corredores, tanques, atiradores, suportes, trapaceiros e brigões jogam de formas diferentes."
+ },
+ "Pick up to 4 monsters for your squad and plan your strategy. Mix cheap runners with heavy tanks, and put the right monster in the right lane.": {
+  "de": "Wähle bis zu 4 Monster für dein Team und plane deine Strategie. Kombiniere günstige Läufer mit schweren Tanks und setze das richtige Monster auf die richtige Spur.",
+  "es": "Elige hasta 4 monstruos para tu equipo y planifica tu estrategia. Combina corredores baratos con tanques pesados y pon el monstruo adecuado en el carril adecuado.",
+  "fr": "Choisissez jusqu'à 4 monstres pour votre équipe et planifiez votre stratégie. Mélangez des coureurs peu coûteux et de lourds tanks, et placez le bon monstre dans le bon couloir.",
+  "ja": "チームに最大4体のモンスターを選び、戦略を立てましょう。コストの安いランナーと重いタンクを組み合わせ、適切なモンスターを適切なレーンに配置します。",
+  "pt": "Escolha até 4 monstros para o seu time e planeje sua estratégia. Misture corredores baratos com tanques pesados e coloque o monstro certo na pista certa."
+ },
+ "Climb through 12 stages, each with its own rival squad, arena and rules. Some stages add twists such as slippery floors, fast energy or turbo belts. Earn stars, clear every stage, then take on the Hard Ladder.": {
+  "de": "Erklimme 12 Stufen, jede mit eigenem gegnerischen Team, eigener Arena und eigenen Regeln. Manche Stufen bringen Besonderheiten wie rutschige Böden, schnelle Energie oder Turbo-Bänder. Sammle Sterne, schaffe jede Stufe und tritt dann gegen die Hard Ladder an.",
+  "es": "Sube por 12 etapas, cada una con su equipo rival, arena y reglas. Algunas etapas añaden giros como suelos resbaladizos, energía rápida o cintas turbo. Gana estrellas, supera todas las etapas y luego enfréntate a la Hard Ladder.",
+  "fr": "Gravissez 12 étapes, chacune avec sa propre équipe rivale, son arène et ses règles. Certaines étapes ajoutent des variantes comme des sols glissants, une énergie rapide ou des tapis turbo. Gagnez des étoiles, terminez chaque étape, puis affrontez la Hard Ladder.",
+  "ja": "それぞれにライバルチーム、アリーナ、ルールがある12のステージを登りましょう。滑りやすい床、速いエネルギー回復、ターボベルトなどの仕掛けがあるステージもあります。星を集めてすべてのステージをクリアしたら、Hard Ladder に挑戦しましょう。",
+  "pt": "Suba 12 fases, cada uma com seu próprio time rival, arena e regras. Algumas fases trazem mudanças como pisos escorregadios, energia rápida ou esteiras turbo. Ganhe estrelas, complete todas as fases e depois enfrente a Hard Ladder."
+ },
+ "Play a fast match: choose your arena, pick a difficulty and set the match goal to Quick 11 or Classic 21.": {
+  "de": "Spiele ein schnelles Match: Wähle deine Arena, lege einen Schwierigkeitsgrad fest und setze das Spielziel auf Quick 11 oder Classic 21.",
+  "es": "Juega una partida rápida: elige tu arena, escoge una dificultad y fija el objetivo de la partida en Quick 11 o Classic 21.",
+  "fr": "Jouez une partie rapide : choisissez votre arène, sélectionnez une difficulté et fixez l'objectif de la partie sur Quick 11 ou Classic 21.",
+  "ja": "手早く対戦：アリーナを選び、難易度を決め、勝利条件を Quick 11 か Classic 21 に設定します。",
+  "pt": "Jogue uma partida rápida: escolha sua arena, selecione uma dificuldade e defina a meta da partida como Quick 11 ou Classic 21."
+ },
+ "A new Daily Challenge every day, with a changing arena and twist. Win to build a streak.": {
+  "de": "Jeden Tag eine neue Daily Challenge mit wechselnder Arena und Besonderheit. Gewinne, um eine Siegesserie aufzubauen.",
+  "es": "Un nuevo Daily Challenge cada día, con una arena y un giro que cambian. Gana para acumular una racha.",
+  "fr": "Un nouveau Daily Challenge chaque jour, avec une arène et une variante qui changent. Gagnez pour construire une série.",
+  "ja": "アリーナと仕掛けが変わる新しい Daily Challenge が毎日登場。勝って連勝記録を伸ばしましょう。",
+  "pt": "Um novo Daily Challenge todo dia, com arena e mudança diferentes. Vença para construir uma sequência."
+ },
+ "Three arenas": {
+  "de": "Drei Arenen",
+  "es": "Tres arenas",
+  "fr": "Trois arènes",
+  "ja": "3つのアリーナ",
+  "pt": "Três arenas"
+ },
+ "Sunny Meadow, a classic open field with Power Star boosts. Warp Garden, with linked teleporters and hedge bumpers. Bumper Factory, with moving conveyor lanes and steel pinball bumpers.": {
+  "de": "Sunny Meadow, ein klassisches offenes Feld mit Power-Star-Boosts. Warp Garden mit verbundenen Teleportern und Hecken-Bumpern. Bumper Factory mit beweglichen Förderband-Spuren und stählernen Flipper-Bumpern.",
+  "es": "Sunny Meadow, un campo abierto clásico con potenciadores Power Star. Warp Garden, con teletransportadores enlazados y setos que rebotan. Bumper Factory, con carriles de cinta transportadora en movimiento y bumpers de acero tipo pinball.",
+  "fr": "Sunny Meadow, un terrain ouvert classique avec des bonus Power Star. Warp Garden, avec des téléporteurs reliés et des haies rebondissantes. Bumper Factory, avec des couloirs de convoyeur mobiles et des bumpers en acier façon flipper.",
+  "ja": "Power Star ブーストがある、開けた定番のフィールド Sunny Meadow。つながったテレポーターと生け垣のバンパーがある Warp Garden。動くコンベアのレーンと鉄のピンボールバンパーがある Bumper Factory。",
+  "pt": "Sunny Meadow, um campo aberto clássico com bônus Power Star. Warp Garden, com teletransportadores conectados e cercas-vivas que rebatem. Bumper Factory, com pistas de esteira em movimento e bumpers de aço estilo pinball."
+ },
+ "Monsterpedia &amp; skins": {
+  "de": "Monsterpedia &amp; Skins",
+  "es": "Monsterpedia y aspectos",
+  "fr": "Monsterpedia &amp; skins",
+  "ja": "Monsterpedia ＆ スキン",
+  "pt": "Monsterpedia e skins"
+ },
+ "Browse every monster in the Monsterpedia to see its stats and ability. Unlock new monsters as you play, then customize with skins, hats and arena themes.": {
+  "de": "Sieh dir jedes Monster in der Monsterpedia an, um seine Werte und Fähigkeit zu sehen. Schalte beim Spielen neue Monster frei und passe sie mit Skins, Hüten und Arena-Themen an.",
+  "es": "Consulta cada monstruo en la Monsterpedia para ver sus estadísticas y su habilidad. Desbloquea nuevos monstruos mientras juegas y personalízalos con aspectos, sombreros y temas de arena.",
+  "fr": "Parcourez chaque monstre dans la Monsterpedia pour voir ses statistiques et sa capacité. Débloquez de nouveaux monstres en jouant, puis personnalisez-les avec des skins, des chapeaux et des thèmes d'arène.",
+  "ja": "Monsterpedia で各モンスターのステータスと能力を確認できます。プレイしながら新しいモンスターを解放し、スキン、帽子、アリーナテーマでカスタマイズしましょう。",
+  "pt": "Veja cada monstro na Monsterpedia para conferir seus atributos e sua habilidade. Desbloqueie novos monstros enquanto joga e personalize com skins, chapéus e temas de arena."
+ },
+ "Achievements &amp; daily missions": {
+  "de": "Erfolge &amp; tägliche Missionen",
+  "es": "Logros y misiones diarias",
+  "fr": "Succès &amp; missions quotidiennes",
+  "ja": "実績＆デイリーミッション",
+  "pt": "Conquistas e missões diárias"
+ },
+ "Earn achievements for wins, skillful plays and collection milestones, and complete Daily Missions for extra goals each day.": {
+  "de": "Verdiene Erfolge für Siege, geschickte Spielzüge und Sammel-Meilensteine und erledige tägliche Missionen für zusätzliche Ziele an jedem Tag.",
+  "es": "Consigue logros por victorias, jugadas hábiles e hitos de colección, y completa misiones diarias para tener objetivos extra cada día.",
+  "fr": "Gagnez des succès pour vos victoires, vos actions habiles et vos étapes de collection, et accomplissez des missions quotidiennes pour des objectifs supplémentaires chaque jour.",
+  "ja": "勝利、巧みなプレイ、コレクションの節目で実績を獲得し、毎日のデイリーミッションで追加の目標に挑戦しましょう。",
+  "pt": "Ganhe conquistas por vitórias, jogadas habilidosas e marcos de coleção, e complete missões diárias para ter objetivos extras a cada dia."
+ },
+ "Details": {
+  "de": "Details",
+  "es": "Detalles",
+  "fr": "Détails",
+  "ja": "詳細",
+  "pt": "Detalhes"
+ },
+ "For iPhone and iPad, requires iOS 17.0 or later.": {
+  "de": "Für iPhone und iPad, erfordert iOS 17.0 oder neuer.",
+  "es": "Para iPhone y iPad, requiere iOS 17.0 o posterior.",
+  "fr": "Pour iPhone et iPad, nécessite iOS 17.0 ou version ultérieure.",
+  "ja": "iPhone と iPad に対応、iOS 17.0 以降が必要です。",
+  "pt": "Para iPhone e iPad, requer iOS 17.0 ou posterior."
+ },
+ "Android version: coming soon, currently in testing.": {
+  "de": "Android-Version: demnächst, derzeit in der Testphase.",
+  "es": "Versión para Android: próximamente, actualmente en pruebas.",
+  "fr": "Version Android : bientôt disponible, actuellement en test.",
+  "ja": "Android 版：近日公開、現在テスト中です。",
+  "pt": "Versão para Android: em breve, atualmente em testes."
+ },
+ "Questions or bug reports? Email": {
+  "de": "Fragen oder Fehler gefunden? Schreib an",
+  "es": "¿Preguntas o errores? Escribe a",
+  "fr": "Une question ou un bug ? Écrivez à",
+  "ja": "ご質問やバグのご報告は",
+  "pt": "Dúvidas ou bugs? Envie um e-mail para"
+ },
+ ".": {
+  "ja": "までメールでお送りください。"
+ },
+ "Cranklings Support": {
+  "de": "Cranklings-Support",
+  "es": "Soporte de Cranklings",
+  "fr": "Assistance Cranklings",
+  "ja": "Cranklings サポート",
+  "pt": "Suporte do Cranklings"
+ },
+ "Privacy Policy": {
+  "de": "Datenschutzerklärung",
+  "es": "Política de privacidad",
+  "fr": "Politique de confidentialité",
+  "ja": "プライバシーポリシー",
+  "pt": "Política de privacidade"
+ },
+ "&larr; Back to orehruoy.com": {
+  "de": "&larr; Zurück zu orehruoy.com",
+  "es": "&larr; Volver a orehruoy.com",
+  "fr": "&larr; Retour à orehruoy.com",
+  "ja": "&larr; orehruoy.com に戻る",
+  "pt": "&larr; Voltar para orehruoy.com"
+ },
+ "Cranklings: Wind-Up Arena is a landscape arena game. Drag a monster onto the arena, wind it up, launch it and score. Out now on iPhone and iPad; Android coming soon.": {
+  "de": "Cranklings: Wind-Up Arena ist ein Arena-Spiel im Querformat. Ziehe ein Monster auf die Arena, zieh es auf, lass es los und punkte. Jetzt für iPhone und iPad; Android folgt bald.",
+  "es": "Cranklings: Wind-Up Arena es un juego de arena en horizontal. Arrastra un monstruo a la arena, dale cuerda, lánzalo y anota. Ya disponible en iPhone y iPad; Android, próximamente.",
+  "fr": "Cranklings: Wind-Up Arena est un jeu d'arène en mode paysage. Glissez un monstre sur l'arène, remontez-le, lancez-le et marquez. Disponible sur iPhone et iPad ; Android bientôt.",
+  "ja": "Cranklings: Wind-Up Arena は横画面のアリーナゲームです。モンスターをアリーナにドラッグし、巻き上げ、発射して得点します。iPhone と iPad で配信中。Android は近日公開。",
+  "pt": "Cranklings: Wind-Up Arena é um jogo de arena na horizontal. Arraste um monstro para a arena, dê corda, lance e marque. Já disponível para iPhone e iPad; Android em breve."
+ },
+ "Cranklings links": {
+  "de": "Cranklings-Links",
+  "es": "Enlaces de Cranklings",
+  "fr": "Liens Cranklings",
+  "ja": "Cranklings のリンク",
+  "pt": "Links do Cranklings"
+ }
+}
