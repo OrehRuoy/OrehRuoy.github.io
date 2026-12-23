@@ -71,7 +71,7 @@ function translate(html, lang) {
     out = out.replace(/\b(alt|aria-label|data-caption|data-title|content)="([^"]*)"/g, (m, attr, val, off, s) => {
       if (attr === 'content') {
         const tagStart = s.lastIndexOf('<', off);
-        if (!/name="description"/.test(s.slice(tagStart, off))) return m;
+        if (!/(?:name="(?:description|twitter:title|twitter:description)"|property="og:(?:title|description)")/.test(s.slice(tagStart, off))) return m;
       }
       const t = tr(val);
       return t == null ? m : `${attr}="${t}"`;
@@ -98,6 +98,7 @@ function buildPage(page, lang) {
 
   html = html.replace('<html lang="en">', `<html lang="${lang}">`);
   html = html.replace(/<link rel="canonical" href="[^"]+">/, `<link rel="canonical" href="${urlFor(lang, page)}">\n${hreflangBlock(page)}`);
+  html = html.replace(/<meta property="og:url" content="[^"]+">/, `<meta property="og:url" content="${urlFor(lang, page)}">`);
 
   if (page.id === 'home') {
     html = html.replace('href="https://orehruoy.com/Cranklings/">', `href="/${lang}/Cranklings/">`);
