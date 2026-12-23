@@ -1975,5 +1975,33 @@
   "fr": "Liens Cranklings",
   "ja": "Cranklings のリンク",
   "pt": "Links do Cranklings"
+ },
+ "Unscrew &amp; sort": {
+  "de": "Aufschrauben &amp; sortieren",
+  "es": "Destornilla y ordena",
+  "fr": "Dévissez et triez",
+  "ja": "ネジを外して仕分けよう",
+  "pt": "Desparafuse e separe"
+ },
+ "Circuit Sort — unscrew and sort": {
+  "de": "Circuit Sort — aufschrauben und sortieren",
+  "es": "Circuit Sort — destornilla y ordena",
+  "fr": "Circuit Sort — dévissez et triez",
+  "ja": "Circuit Sort — ネジを外して仕分けよう",
+  "pt": "Circuit Sort — desparafuse e separe"
+ },
+ "Unlock new skins": {
+  "de": "Neue Skins freischalten",
+  "es": "Desbloquea nuevos aspectos",
+  "fr": "Débloquez de nouveaux skins",
+  "ja": "新しいスキンをアンロック",
+  "pt": "Desbloqueie novos visuais"
+ },
+ "Circuit Sort — unlock new skins": {
+  "de": "Circuit Sort — neue Skins freischalten",
+  "es": "Circuit Sort — desbloquea nuevos aspectos",
+  "fr": "Circuit Sort — débloquez de nouveaux skins",
+  "ja": "Circuit Sort — 新しいスキンをアンロック",
+  "pt": "Circuit Sort — desbloqueie novos visuais"
  }
 }
