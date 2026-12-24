@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visual Timer — OrehRuoy</title>
+  <meta name="description" content="Visual Timer is an ad-free visual countdown timer for iPhone and iPad. A shrinking disc shows the time left, with Live Activity and Dynamic Island support. Coming soon.">
+  <link rel="canonical" href="https://orehruoy.com/VisualTimer/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://orehruoy.com/VisualTimer/">
+  <meta property="og:title" content="Visual Timer — OrehRuoy">
+  <meta property="og:description" content="Visual Timer is an ad-free visual countdown timer for iPhone and iPad. A shrinking disc shows the time left, with Live Activity and Dynamic Island support. Coming soon.">
+  <meta property="og:image" content="https://orehruoy.com/assets/apps/visual-timer/icon/icon.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Visual Timer app icon">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Visual Timer — OrehRuoy">
+  <meta name="twitter:description" content="Visual Timer is an ad-free visual countdown timer for iPhone and iPad. A shrinking disc shows the time left, with Live Activity and Dynamic Island support. Coming soon.">
+  <meta name="twitter:image" content="https://orehruoy.com/assets/apps/visual-timer/icon/icon.png">
+  <link rel="icon" href="/assets/apps/visual-timer/icon/icon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --card: #ffffff;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --line: #e4ddd2;
+      --accent: #0d7a84;
+      --accent-dark: #095b63;
+      --coral: #e85d4a;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    body {
+      margin: 0;
+      font-family: "DM Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-wrap: break-word;
+    }
+    a { color: var(--accent-dark); }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    nav {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.15rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-logo {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-size: 1.5rem;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .nav-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.5rem 1.25rem; font-size: 0.95rem; }
+    .nav-links a { text-decoration: none; color: var(--muted); padding: 0.35rem 0; }
+    .nav-links a:hover { color: var(--ink); }
+    main { max-width: 960px; margin: 0 auto; padding: 2.25rem 1.25rem 3.5rem; }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 1.5rem;
+      margin-bottom: 2.25rem;
+    }
+    .app-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      border: 1px solid var(--line);
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      flex-shrink: 0;
+    }
+    .hero-copy { flex: 1 1 280px; min-width: 0; }
+    .kicker {
+      margin: 0 0 0.25rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-dark);
+    }
+    h1 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(2.1rem, 5vw, 3rem);
+      line-height: 1.1;
+      margin: 0 0 0.6rem;
+    }
+    .lede {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin: 0 0 1.25rem;
+      max-width: 40rem;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem 1.25rem; }
+    .soon-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.6rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid #f1c9c2;
+      background: #fdf1ee;
+      color: #9a3b2c;
+      font-weight: 600;
+      font-size: 0.98rem;
+    }
+    .soon-pill::before {
+      content: "";
+      width: 0.6rem;
+      height: 0.6rem;
+      border-radius: 50%;
+      background: var(--coral);
+      flex-shrink: 0;
+    }
+    .btn-link { font-size: 0.95rem; font-weight: 500; padding: 0.35rem 0; }
+    .section { margin: 2.5rem 0 0; }
+    .section h2, .support h2 {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-weight: 400;
+      font-size: 1.75rem;
+      margin: 0 0 1rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.15rem;
+      margin: 1.25rem 0 0;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.35rem 1.4rem;
+    }
+    .card h3 { margin: 0 0 0.65rem; font-size: 1.08rem; }
+    .card ul { margin: 0; padding-left: 1.2rem; color: var(--muted); }
+    .card li { margin-bottom: 0.4rem; }
+    .details {
+      margin: 1.25rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 0.75rem 1.5rem;
+    }
+    .details li { color: var(--muted); }
+    .details strong { color: var(--ink); }
+    .support { margin: 3rem 0 0; scroll-margin-top: 1.5rem; }
+    .faq { display: grid; gap: 0.9rem; margin: 1.25rem 0 1.5rem; }
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.1rem 1.3rem;
+    }
+    .faq-item h3 { margin: 0 0 0.35rem; font-size: 1.02rem; }
+    .faq-item p { margin: 0; color: var(--muted); }
+    .note {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 1.1rem 1.3rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .note p { margin: 0; }
+    footer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 2.5rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.4rem;
+      align-items: center;
+    }
+    footer a { color: var(--muted); padding: 0.35rem 0; }
+    @media (max-width: 520px) {
+      nav { flex-wrap: wrap; }
+      .app-icon { width: 80px; height: 80px; border-radius: 18px; }
+    }
+  </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-FMWJ81DMMD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    /* Consent Mode v2: analytics off by default in the EEA, UK and CH until the visitor accepts; on elsewhere. */
+    gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', region: ['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH'], wait_for_update: 500});
+    gtag('consent', 'default', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'});
+    try { var oc = localStorage.getItem('orehruoy_consent'); if (oc === 'granted' || oc === 'denied') { gtag('consent', 'update', {ad_storage: oc, ad_user_data: oc, ad_personalization: oc, analytics_storage: oc}); } } catch (e) {}
+    gtag('js', new Date());
+    gtag('config', 'G-FMWJ81DMMD');
+  </script>
+  <script src="/consent.js" defer></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Visual Timer",
+    "url": "https://orehruoy.com/VisualTimer/",
+    "image": "https://orehruoy.com/assets/apps/visual-timer/icon/icon.png",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "iOS 17.0 or later",
+    "author": { "@type": "Person", "name": "Brock Hall" }
+  }
+  </script>
+</head>
+<body>
+  <nav aria-label="Primary">
+    <a class="nav-logo" href="https://orehruoy.com/">OrehRuoy</a>
+    <div class="nav-links">
+      <a href="https://orehruoy.com/#apps">All apps</a>
+      <a href="#support">Support</a>
+      <a href="privacy.html">App privacy</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <img class="app-icon" src="/assets/apps/visual-timer/icon/icon.webp" alt="Visual Timer app icon" width="96" height="96" decoding="async">
+      <div class="hero-copy">
+        <p class="kicker">iPhone &amp; iPad &middot; Productivity</p>
+        <h1>Visual Timer</h1>
+        <p class="lede">A clean, ad-free visual countdown timer. A shrinking disc shows how much time is left at a glance, down to the second, and the countdown stays visible on your Lock Screen and in the Dynamic Island.</p>
+        <div class="cta-row">
+          <span class="soon-pill">Coming soon to the App Store</span>
+          <a class="btn-link" href="privacy.html">Visual Timer Privacy Policy</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-heading">
+      <h2 id="features-heading">What it does</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>See time at a glance</h3>
+          <ul>
+            <li>Full-screen countdown disc that shrinks as time runs out</li>
+            <li>Set durations down to the second, from 1 second up to 24 hours</li>
+            <li>Show or hide the numeric countdown</li>
+            <li>Pause, resume, and reset, plus hold to stop</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Presets and alerts</h3>
+          <ul>
+            <li>Starter presets (Focus, Sprint, and Deep Work) plus your own saved, labeled presets</li>
+            <li>Live Activity and Dynamic Island countdown on supported iPhones, for timers up to 8 hours (the iOS limit)</li>
+            <li>On iOS 26, Alarms can sound your end alert even in Silent or Focus mode, with your permission</li>
+            <li>On iOS 17&ndash;25, or when Alarms permission is off, a local notification delivers the end alert</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Free, ad-free, private</h3>
+          <ul>
+            <li>Free download and 100% ad-free</li>
+            <li>Optional one-time <strong>Visual Timer Pro</strong> unlock with Family Sharing: unlimited saved labeled presets, extra visual color styles, and extra end sounds. No subscription.</li>
+            <li>No account, and your presets and settings stay on your device</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="details-heading">
+      <h2 id="details-heading">Details</h2>
+      <ul class="details">
+        <li><strong>Requires:</strong> iOS 17.0 or later on iPhone and iPad</li>
+        <li><strong>Price:</strong> free download, with an optional one-time Pro unlock</li>
+        <li><strong>11 languages:</strong> English, Spanish (Spain), Spanish (Latin America), German, French, Italian, Japanese, Korean, Portuguese (Brazil), Dutch, and Traditional Chinese</li>
+        <li><strong>Developer:</strong> Brock Hall (OrehRuoy)</li>
+      </ul>
+    </section>
+
+    <section class="support" id="support" aria-labelledby="support-heading">
+      <h2 id="support-heading">Support</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <h3>How do end alerts work on different iOS versions?</h3>
+          <p>On iOS 26 and later, Visual Timer uses Alarms to sound your end alert reliably, even when Silent or Focus mode is on, if you allow Alarms. On iOS 17&ndash;25, or if Alarms permission is off, it uses a local notification instead. Silent mode may mute a notification sound.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why isn&rsquo;t my Live Activity showing?</h3>
+          <p>iOS limits Live Activities to 8 hours. Timers longer than 8 hours skip the Live Activity, and the app shows a short note. Your end alert still goes off on time. Live Activities can also be turned off for an app in iOS Settings.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How do I restore Visual Timer Pro?</h3>
+          <p>Open Settings in Visual Timer and tap Restore Purchases while signed in with the Apple Account that bought Pro, or with a Family Sharing account in the same family. Apple handles the purchase, so purchases can also be checked in your App Store purchase history.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Where are my presets stored?</h3>
+          <p>Presets and settings are saved only on your device. Deleting the app removes them.</p>
+        </div>
+      </div>
+      <div class="note">
+        <p>Questions or bug reports? Email <a href="mailto:hallanhype@gmail.com">hallanhype@gmail.com</a>. Read the <a href="privacy.html">Visual Timer Privacy Policy</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>&copy; 2026 Brock Hall &middot; OrehRuoy</span>
+    <a href="https://orehruoy.com/">Home</a>
+    <a href="privacy.html">Visual Timer Privacy</a>
+    <a href="https://orehruoy.com/privacy.html">Privacy</a>
+    <a href="mailto:hallanhype@gmail.com">hallanhype@gmail.com</a>
+  </footer>
+
+  <script data-goatcounter="https://orehruoy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
