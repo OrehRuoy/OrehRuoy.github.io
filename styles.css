@@ -25,6 +25,7 @@
   --oildue: #ff453a;
   --clickety: #e07a5f;
   --sewlens: #e0b15a;
+  --visualtimer: #e85d4a;
 
   --radius: 18px;
   --shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
@@ -367,6 +368,7 @@ button {
 .app-card[data-accent="oildue"]:hover { border-color: rgba(255, 69, 58, 0.4); }
 .app-card[data-accent="clickety"]:hover { border-color: rgba(224, 122, 95, 0.45); }
 .app-card[data-accent="sewlens"]:hover { border-color: rgba(224, 177, 90, 0.45); }
+.app-card[data-accent="visualtimer"]:hover { border-color: rgba(232, 93, 74, 0.45); }
 
 /* Showcases */
 .showcase {
@@ -394,6 +396,7 @@ button {
 .showcase[data-accent="oildue"]::before { background: radial-gradient(circle at 20% 30%, var(--oildue), transparent 55%); }
 .showcase[data-accent="clickety"]::before { background: radial-gradient(circle at 20% 30%, var(--clickety), transparent 55%); }
 .showcase[data-accent="sewlens"]::before { background: radial-gradient(circle at 20% 30%, var(--sewlens), transparent 55%); }
+.showcase[data-accent="visualtimer"]::before { background: radial-gradient(circle at 20% 30%, var(--visualtimer), transparent 55%); }
 
 .showcase-inner {
   position: relative;

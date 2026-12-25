@@ -10,7 +10,8 @@
     '6805591903': 'oil_due',
     '6817437890': 'clickety',
     '6830324321': 'sewlens',
-    '6846175102': 'cranklings'
+    '6846175102': 'cranklings',
+    '6851462828': 'visual_timer'
   };
 
   var APP_BY_PACKAGE = {

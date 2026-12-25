@@ -66,12 +66,12 @@
   "ja": "作り手の鏡",
   "pt": "O espelho do criador"
  },
- "Eleven projects. Tap a card to jump in.": {
-  "de": "Elf Projekte. Tippe auf eine Karte, um loszulegen.",
-  "es": "Once proyectos. Toca una tarjeta para entrar.",
-  "fr": "Onze projets. Touchez une carte pour y accéder.",
-  "ja": "11のプロジェクト。カードをタップしてご覧ください。",
-  "pt": "Onze projetos. Toque em um cartão para entrar."
+ "Twelve projects. Tap a card to jump in.": {
+  "de": "Zwölf Projekte. Tippe auf eine Karte, um loszulegen.",
+  "es": "Doce proyectos. Toca una tarjeta para entrar.",
+  "fr": "Douze projets. Touchez une carte pour y accéder.",
+  "ja": "12のプロジェクト。カードをタップしてご覧ください。",
+  "pt": "Doze projetos. Toque em um cartão para entrar."
  },
  "All": {
   "de": "Alle",
@@ -593,13 +593,6 @@
   "fr": "&copy; 2026 Brock Hall. Tous droits réservés.",
   "ja": "&copy; 2026 Brock Hall. All rights reserved.",
   "pt": "&copy; 2026 Brock Hall. Todos os direitos reservados."
- },
- "OrehRuoy — indie Android & iOS developer. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, and SewLens.": {
-  "de": "OrehRuoy — unabhängiger Android- &amp; iOS-Entwickler. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety und SewLens.",
-  "es": "OrehRuoy: desarrollador independiente de Android e iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety y SewLens.",
-  "fr": "OrehRuoy — développeur indépendant Android &amp; iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety et SewLens.",
-  "ja": "OrehRuoy — インディー Android &amp; iOS 開発者。Circuit Sort、Cranklings、What's 4 Dinner、Fork It、SensorFit、Spectrum Sync、StimPad、Taptico、Oil Due、Clickety、SewLens。",
-  "pt": "OrehRuoy — desenvolvedor independente de Android e iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety e SewLens."
  },
  "Main": {
   "de": "Hauptnavigation",
@@ -2003,5 +1996,82 @@
   "fr": "Circuit Sort — débloquez de nouveaux skins",
   "ja": "Circuit Sort — 新しいスキンをアンロック",
   "pt": "Circuit Sort — desbloqueie novos visuais"
+ },
+ "OrehRuoy — indie Android & iOS developer. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, SewLens, and Visual Timer: Focus Disc.": {
+  "de": "OrehRuoy — unabhängiger Android- &amp; iOS-Entwickler. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, SewLens und Visual Timer: Focus Disc.",
+  "es": "OrehRuoy: desarrollador independiente de Android e iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, SewLens y Visual Timer: Focus Disc.",
+  "fr": "OrehRuoy — développeur indépendant Android &amp; iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, SewLens et Visual Timer: Focus Disc.",
+  "ja": "OrehRuoy — インディー Android &amp; iOS 開発者。Circuit Sort、Cranklings、What's 4 Dinner、Fork It、SensorFit、Spectrum Sync、StimPad、Taptico、Oil Due、Clickety、SewLens、Visual Timer: Focus Disc。",
+  "pt": "OrehRuoy — desenvolvedor independente de Android e iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, SewLens e Visual Timer: Focus Disc."
+ },
+ "Visual countdown timer for focus.": {
+  "de": "Visueller Countdown-Timer zum Fokussieren.",
+  "es": "Temporizador visual de cuenta atrás para concentrarte.",
+  "fr": "Minuteur visuel pour rester concentré.",
+  "ja": "集中のためのビジュアルカウントダウンタイマー。",
+  "pt": "Timer visual de contagem regressiva para foco."
+ },
+ "Visual Timer: Focus Disc icon": {
+  "de": "Symbol von Visual Timer: Focus Disc",
+  "es": "Icono de Visual Timer: Focus Disc",
+  "fr": "Icône de Visual Timer: Focus Disc",
+  "ja": "Visual Timer: Focus Disc のアイコン",
+  "pt": "Ícone do Visual Timer: Focus Disc"
+ },
+ "An ad-free visual countdown timer for iPhone and iPad. Set a duration and a colored disc shrinks as time runs down, so the time left is clear at a glance. Save presets down to the second, add an optional label, and follow the countdown on the Lock Screen and in the Dynamic Island. Free download, with an optional one-time Pro unlock. No ads, no account.": {
+  "de": "Ein werbefreier visueller Countdown-Timer für iPhone und iPad. Stelle eine Dauer ein, und eine farbige Scheibe schrumpft, während die Zeit abläuft, sodass die Restzeit auf einen Blick klar ist. Speichere Voreinstellungen sekundengenau, füge optional eine Bezeichnung hinzu und verfolge den Countdown auf dem Sperrbildschirm und in der Dynamic Island. Kostenloser Download mit optionaler einmaliger Pro-Freischaltung. Keine Werbung, kein Konto.",
+  "es": "Un temporizador visual de cuenta atrás sin anuncios para iPhone y iPad. Elige una duración y un disco de color se reduce a medida que pasa el tiempo, así que ves el tiempo restante de un vistazo. Guarda preajustes con precisión de segundos, añade una etiqueta opcional y sigue la cuenta atrás en la pantalla de bloqueo y en la Dynamic Island. Descarga gratuita, con un desbloqueo Pro opcional de pago único. Sin anuncios ni cuenta.",
+  "fr": "Un minuteur visuel sans publicité pour iPhone et iPad. Choisissez une durée : un disque coloré rétrécit à mesure que le temps s'écoule, pour voir le temps restant d'un coup d'œil. Enregistrez des préréglages à la seconde près, ajoutez un libellé facultatif et suivez le compte à rebours sur l'écran verrouillé et dans la Dynamic Island. Téléchargement gratuit, avec un déblocage Pro facultatif en achat unique. Sans publicité ni compte.",
+  "ja": "iPhone と iPad 向けの広告なしビジュアルカウントダウンタイマー。時間を設定すると、残り時間に合わせて色付きの円が小さくなっていくので、残り時間が一目でわかります。秒単位でプリセットを保存し、任意のラベルを付けて、ロック画面や Dynamic Island でカウントダウンを確認できます。無料でダウンロードでき、任意の買い切り Pro アンロックがあります。広告なし、アカウント不要。",
+  "pt": "Um timer visual de contagem regressiva sem anúncios para iPhone e iPad. Defina uma duração e um disco colorido diminui conforme o tempo passa, para você ver o tempo restante num relance. Salve predefinições com precisão de segundos, adicione um rótulo opcional e acompanhe a contagem regressiva na Tela Bloqueada e na Dynamic Island. Download gratuito, com um desbloqueio Pro opcional de compra única. Sem anúncios e sem conta."
+ },
+ "Available in 11 languages, including English, Spanish, German, French, Italian, Japanese, Korean, Portuguese, Dutch, and Chinese.": {
+  "de": "Verfügbar in 11 Sprachen, darunter Englisch, Spanisch, Deutsch, Französisch, Italienisch, Japanisch, Koreanisch, Portugiesisch, Niederländisch und Chinesisch.",
+  "es": "Disponible en 11 idiomas, incluidos inglés, español, alemán, francés, italiano, japonés, coreano, portugués, neerlandés y chino.",
+  "fr": "Disponible en 11 langues, dont l'anglais, l'espagnol, l'allemand, le français, l'italien, le japonais, le coréen, le portugais, le néerlandais et le chinois.",
+  "ja": "英語、スペイン語、ドイツ語、フランス語、イタリア語、日本語、韓国語、ポルトガル語、オランダ語、中国語など11言語に対応。",
+  "pt": "Disponível em 11 idiomas, incluindo inglês, espanhol, alemão, francês, italiano, japonês, coreano, português, holandês e chinês."
+ },
+ "Save presets, down to the second": {
+  "de": "Voreinstellungen sekundengenau speichern",
+  "es": "Guarda preajustes al segundo",
+  "fr": "Enregistrez des préréglages à la seconde près",
+  "ja": "秒単位でプリセットを保存",
+  "pt": "Salve predefinições com precisão de segundos"
+ },
+ "Watch the countdown disc shrink": {
+  "de": "Sieh zu, wie die Countdown-Scheibe schrumpft",
+  "es": "Mira cómo se reduce el disco de la cuenta atrás",
+  "fr": "Regardez le disque du compte à rebours rétrécir",
+  "ja": "カウントダウンの円が小さくなる様子",
+  "pt": "Veja o disco da contagem regressiva diminuir"
+ },
+ "Visual style and end sound": {
+  "de": "Visueller Stil und Endton",
+  "es": "Estilo visual y sonido final",
+  "fr": "Style visuel et son de fin",
+  "ja": "ビジュアルスタイルと終了音",
+  "pt": "Estilo visual e som final"
+ },
+ "Visual Timer: Focus Disc — save presets, down to the second": {
+  "de": "Visual Timer: Focus Disc — Voreinstellungen sekundengenau speichern",
+  "es": "Visual Timer: Focus Disc — guarda preajustes al segundo",
+  "fr": "Visual Timer: Focus Disc — enregistrez des préréglages à la seconde près",
+  "ja": "Visual Timer: Focus Disc — 秒単位でプリセットを保存",
+  "pt": "Visual Timer: Focus Disc — salve predefinições com precisão de segundos"
+ },
+ "Visual Timer: Focus Disc — watch the countdown disc shrink": {
+  "de": "Visual Timer: Focus Disc — sieh zu, wie die Countdown-Scheibe schrumpft",
+  "es": "Visual Timer: Focus Disc — mira cómo se reduce el disco de la cuenta atrás",
+  "fr": "Visual Timer: Focus Disc — regardez le disque du compte à rebours rétrécir",
+  "ja": "Visual Timer: Focus Disc — カウントダウンの円が小さくなる様子",
+  "pt": "Visual Timer: Focus Disc — veja o disco da contagem regressiva diminuir"
+ },
+ "Visual Timer: Focus Disc — visual style and end sound": {
+  "de": "Visual Timer: Focus Disc — visueller Stil und Endton",
+  "es": "Visual Timer: Focus Disc — estilo visual y sonido final",
+  "fr": "Visual Timer: Focus Disc — style visuel et son de fin",
+  "ja": "Visual Timer: Focus Disc — ビジュアルスタイルと終了音",
+  "pt": "Visual Timer: Focus Disc — estilo visual e som final"
  }
 }
