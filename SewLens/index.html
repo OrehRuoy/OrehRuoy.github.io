@@ -145,6 +145,12 @@
     }
     .sl-page .site-header .glass { background: rgba(255, 253, 249, 0.82); border-color: var(--sl-line); }
     .sl-page .site-header { color: var(--sl-ink); }
+    @media (max-width: 820px) {
+      .sl-page .site-header .glass { background: rgba(255, 253, 249, 0.96); }
+      .sl-page .site-header .nav-links a { color: var(--sl-muted); }
+      .sl-page .site-header .nav-links a:hover,
+      .sl-page .site-header .nav-links a:focus-visible { color: var(--sl-ink); }
+    }
     .sl-page .site-footer { color: var(--text); }
     .sl-skip { position: absolute; left: -9999px; top: 0; background: var(--sl-ink); color: #fff; padding: 0.5rem 1rem; z-index: 200; }
     .sl-skip:focus { left: 0.5rem; top: 0.5rem; }
