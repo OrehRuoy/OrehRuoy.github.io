@@ -226,7 +226,8 @@
     .sl-sub { font-family: var(--font-sans) !important; font-weight: 700 !important; font-size: 1rem !important; letter-spacing: 0.02em; margin: 0 0 0.8rem !important; }
 
     /* Screens */
-    .sl-shots { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.9rem; }
+    .sl-shots { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.9rem; }
+    .sl-shots figure { width: calc((100% - 6 * 0.9rem) / 7); }
     .sl-shots figure { margin: 0; }
     .sl-shots img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--sl-line); background: var(--sl-card); }
     .sl-shots figcaption { margin-top: 0.45rem; font-size: 0.88rem; color: var(--sl-muted); text-align: center; }
@@ -251,7 +252,7 @@
 
     @media (max-width: 980px) {
       .sl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-      .sl-shots { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .sl-shots figure { width: calc((100% - 2 * 0.9rem) / 3); }
     }
     @media (max-width: 760px) {
       .sl-hero-grid, .sl-compare, .sl-print { grid-template-columns: minmax(0, 1fr); }
@@ -262,7 +263,7 @@
       .sl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
       .sl-card-body { padding: 0.75rem 0.8rem 0.9rem; }
       .sl-card h3 { font-size: 1.12rem; }
-      .sl-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sl-shots figure { width: calc((100% - 0.9rem) / 2); }
       .sl-bottom { padding: 2rem 1.2rem; border-radius: 20px; }
     }
   </style>
@@ -503,6 +504,7 @@
         <div class="sl-shots">
           <figure><img src="/assets/apps/sewlens/screenshots/01-garment-photo.webp" alt="SewLens home screen: make a pattern from a garment photo" width="1287" height="2796" loading="lazy" decoding="async"><figcaption>Start with a garment photo</figcaption></figure>
           <figure><img src="/assets/apps/sewlens/screenshots/02-pick-design.webp" alt="SewLens design list, with Aaron A-Shirt selected" width="1287" height="2796" loading="lazy" decoding="async"><figcaption>Pick the matching design</figcaption></figure>
+          <figure><img src="/assets/apps/sewlens/screenshots/02b-standard-sizes.webp" alt="SewLens standard size picker with XS, S, M, L, XL, and 2XL, M selected" width="1287" height="2796" loading="lazy" decoding="async"><figcaption>Standard sizes XS–2XL</figcaption></figure>
           <figure><img src="/assets/apps/sewlens/screenshots/03-measure.webp" alt="SewLens measurement step for chest circumference" width="1287" height="2796" loading="lazy" decoding="async"><figcaption>Measure once</figcaption></figure>
           <figure><img src="/assets/apps/sewlens/screenshots/04-pattern-preview.webp" alt="SewLens pattern preview for an Aaron A-Shirt, with pieces and fabric needed" width="1287" height="2796" loading="lazy" decoding="async"><figcaption>Preview the pattern</figcaption></figure>
           <figure><img src="/assets/apps/sewlens/screenshots/05-pattern-details.webp" alt="SewLens pattern details: paper size, fabric, and next steps" width="1287" height="2796" loading="lazy" decoding="async"><figcaption>Paper and fabric</figcaption></figure>

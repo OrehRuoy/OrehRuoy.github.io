@@ -1644,6 +1644,20 @@
   "ja": "Aaron A-Shirt が選択された SewLens のデザイン一覧",
   "pt": "Lista de modelos do SewLens, com Aaron A-Shirt selecionado"
  },
+ "Standard sizes XS–2XL": {
+  "de": "Standardgrößen XS–2XL",
+  "es": "Tallas estándar XS–2XL",
+  "fr": "Tailles standard XS–2XL",
+  "ja": "標準サイズ XS–2XL",
+  "pt": "Tamanhos padrão XS–2XL"
+ },
+ "SewLens standard size picker with XS, S, M, L, XL, and 2XL, M selected": {
+  "de": "SewLens-Auswahl der Standardgrößen XS, S, M, L, XL und 2XL, M ausgewählt",
+  "es": "Selector de tallas estándar de SewLens con XS, S, M, L, XL y 2XL, con M seleccionada",
+  "fr": "Sélecteur de tailles standard SewLens avec XS, S, M, L, XL et 2XL, M sélectionné",
+  "ja": "XS、S、M、L、XL、2XL から選べる SewLens の標準サイズ選択画面。M が選択されている",
+  "pt": "Seletor de tamanhos padrão do SewLens com XS, S, M, L, XL e 2XL, com M selecionado"
+ },
  "Measure once": {
   "de": "Einmal messen",
   "es": "Mide una vez",
