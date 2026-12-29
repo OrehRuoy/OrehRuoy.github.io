@@ -38,6 +38,14 @@
         "applicationCategory": "LifestyleApplication",
         "operatingSystem": "iOS, iPadOS",
         "image": "https://orehruoy.com/assets/apps/aidalens/icon/icon.png",
+        "screenshot": [
+          "https://orehruoy.com/assets/apps/aidalens/screenshots/01-photo-to-pattern.webp",
+          "https://orehruoy.com/assets/apps/aidalens/screenshots/02-anti-confetti.webp",
+          "https://orehruoy.com/assets/apps/aidalens/screenshots/03-skein-list.webp",
+          "https://orehruoy.com/assets/apps/aidalens/screenshots/04-progress-tracker.webp",
+          "https://orehruoy.com/assets/apps/aidalens/screenshots/05-symbol-pdf.webp",
+          "https://orehruoy.com/assets/apps/aidalens/screenshots/06-offline-no-sub.webp"
+        ],
         "inLanguage": [
           "en",
           "de",
@@ -275,6 +283,23 @@
       .al-specs dd { font-size:1.25rem; }
       .al-sampler { padding:.6rem; border-radius:22px; }
     }
+    .al-shots { display:flex; flex-wrap:wrap; justify-content:center; gap:1.5rem 1.25rem; max-width:960px; margin:0 auto; }
+    .al-shots figure { margin:0; width:calc((100% - 2 * 1.25rem) / 3); min-width:0; }
+    .al-shots .al-shot { display:block; border-radius:18px; }
+    .al-shots img { display:block; width:100%; height:auto; border-radius:18px; border:1px solid var(--al-line); background:var(--al-card); box-shadow:0 6px 18px rgba(43,36,29,.06); }
+    .al-shots figcaption { margin-top:.6rem; font-size:.95rem; font-weight:500; color:var(--al-muted); text-align:center; }
+    .al-page .al-shots-note { text-align:center; color:var(--al-muted); font-size:.85rem; margin-top:1.4rem; }
+    .al-page a.store-badge.apple { display:inline-flex; align-items:center; text-decoration:none; }
+    .al-page a.store-badge.apple img { display:block; width:auto; height:48px; }
+    .al-download { background:var(--al-paper-2); border:1px solid var(--al-line); border-radius:24px; padding:2rem 1.5rem; text-align:center; margin-bottom:1.5rem; }
+    .al-download .al-cta { justify-content:center; margin-top:1.2rem; }
+    .al-page .al-download .al-lead { margin-left:auto; margin-right:auto; }
+    @media (max-width:600px) {
+      .al-shots { gap:1.25rem .75rem; }
+      .al-shots figure { width:calc((100% - .75rem) / 2); }
+      .al-shots .al-shot,.al-shots img { border-radius:14px; }
+      .al-shots figcaption { font-size:.88rem; }
+    }
     @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
   </style>
 </head>
@@ -311,7 +336,10 @@
             <li>Track every stitch on your screen, with no login</li>
           </ul>
           <div class="al-cta">
-            <span class="al-soon">Coming soon to the App Store</span>
+            <span class="al-soon" data-appstore-url="https://apps.apple.com/app/id6853718820">Coming soon to the App Store</span>
+            <!-- On App Store launch: remove the "Coming soon" span above and uncomment the badge below.
+            <a class="store-badge apple" href="https://apps.apple.com/app/id6853718820" target="_blank" rel="noopener noreferrer" data-app="aidalens"><img src="/assets/badges/app-store.svg" alt="Download AidaLens on the App Store" width="144" height="48"></a>
+            -->
             <a class="al-btn" href="#features">Explore features</a>
             <p class="al-note">Free photo previews. Optional one-time unlock, no subscription.</p>
           </div>
@@ -326,6 +354,25 @@
             </dl>
           </div>
         </aside>
+      </div>
+    </section>
+
+    <section class="al-section" id="inside-the-app" aria-labelledby="al-inside">
+      <div class="al-wrap">
+        <div class="al-section-head">
+          <p class="al-kicker">Inside the app</p>
+          <h2 id="al-inside">From your photo to your last stitch</h2>
+          <p class="al-lead">See how AidaLens turns a picture into a cross stitch pattern, gathers your thread list, and follows your progress.</p>
+        </div>
+        <div class="al-shots">
+          <figure><a class="al-shot" href="/assets/apps/aidalens/screenshots/01-photo-to-pattern.webp"><img src="/assets/apps/aidalens/screenshots/01-photo-to-pattern.webp" alt="AidaLens turning a photo of a poppy into a cross stitch pattern, with DMC or Anchor thread, fabric count, grid size, and color controls." width="720" height="1564" loading="lazy" decoding="async"></a><figcaption>Photo to pattern</figcaption></figure>
+          <figure><a class="al-shot" href="/assets/apps/aidalens/screenshots/02-anti-confetti.webp"><img src="/assets/apps/aidalens/screenshots/02-anti-confetti.webp" alt="AidaLens Anti-Confetti before and after comparison, showing scattered single stitches merged into cleaner blocks of color." width="720" height="1564" loading="lazy" decoding="async"></a><figcaption>Clean up stray stitches</figcaption></figure>
+          <figure><a class="al-shot" href="/assets/apps/aidalens/screenshots/03-skein-list.webp"><img src="/assets/apps/aidalens/screenshots/03-skein-list.webp" alt="AidaLens skein shopping list showing DMC thread codes, color swatches, symbols, skein counts, and checkboxes for collected threads." width="720" height="1564" loading="lazy" decoding="async"></a><figcaption>Prepare your thread list</figcaption></figure>
+          <figure><a class="al-shot" href="/assets/apps/aidalens/screenshots/04-progress-tracker.webp"><img src="/assets/apps/aidalens/screenshots/04-progress-tracker.webp" alt="AidaLens stitch tracker showing a cross stitch chart with completed stitches marked and orange stitches highlighted, 9 percent done." width="720" height="1564" loading="lazy" decoding="async"></a><figcaption>Track every stitch</figcaption></figure>
+          <figure><a class="al-shot" href="/assets/apps/aidalens/screenshots/05-symbol-pdf.webp"><img src="/assets/apps/aidalens/screenshots/05-symbol-pdf.webp" alt="Printable AidaLens PDF with a pattern cover and a multi-page cross stitch symbol chart on a numbered grid." width="720" height="1564" loading="lazy" decoding="async"></a><figcaption>Print symbol charts</figcaption></figure>
+          <figure><a class="al-shot" href="/assets/apps/aidalens/screenshots/06-offline-no-sub.webp"><img src="/assets/apps/aidalens/screenshots/06-offline-no-sub.webp" alt="AidaLens home screen with options to start from a photo, import an OXS chart, or try a sample pattern, highlighting offline use and no subscription." width="720" height="1564" loading="lazy" decoding="async"></a><figcaption>Offline, no subscription</figcaption></figure>
+        </div>
+        <p class="al-shots-note">Select any screenshot to view it larger.</p>
       </div>
     </section>
 
@@ -445,6 +492,22 @@
         <details><summary>Which fabric counts and thread colors can I use?</summary><p>Choose a grid from 40×40 up to 300×300 stitches and pick 14ct, 16ct, or 18ct Aida. AidaLens shows the finished size in inches and centimeters. You can use 8 to 64 colors, matched to DMC (454 colors) or Anchor (444 colors).</p></details>
         <details><summary>Can I track a cross stitch chart I already have?</summary><p>Yes. Import charts in the open .OXS format and track your progress in AidaLens.</p></details>
         <details><summary>How do I get support?</summary><p>Email <a class="al-link" href="mailto:hallanhype@gmail.com?subject=AidaLens%20support">hallanhype@gmail.com</a> with &quot;AidaLens&quot; in the subject line. Include your device model and iOS version, and describe what happened, so we can help.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="al-section" id="download" aria-labelledby="al-download">
+      <div class="al-wrap">
+        <div class="al-download">
+          <h2 id="al-download">Make your next cross stitch pattern with AidaLens</h2>
+          <p class="al-lead">Turn your photos into stitch charts and track your progress offline on iPhone and iPad.</p>
+          <div class="al-cta">
+            <span class="al-soon" data-appstore-url="https://apps.apple.com/app/id6853718820">Coming soon to the App Store</span>
+            <!-- On App Store launch: remove the "Coming soon" span above and uncomment the badge below.
+            <a class="store-badge apple" href="https://apps.apple.com/app/id6853718820" target="_blank" rel="noopener noreferrer" data-app="aidalens"><img src="/assets/badges/app-store.svg" alt="Download AidaLens on the App Store" width="144" height="48"></a>
+            -->
+            <p class="al-note">Free photo previews. Optional one-time unlock, no subscription.</p>
+          </div>
         </div>
       </div>
     </section>

@@ -11,7 +11,8 @@
     '6817437890': 'clickety',
     '6830324321': 'sewlens',
     '6846175102': 'cranklings',
-    '6851462828': 'visual_timer'
+    '6851462828': 'visual_timer',
+    '6853718820': 'aidalens'
   };
 
   var APP_BY_PACKAGE = {
