@@ -2087,5 +2087,138 @@
   "fr": "Visual Timer: Focus Disc — style visuel et son de fin",
   "ja": "Visual Timer: Focus Disc — ビジュアルスタイルと終了音",
   "pt": "Visual Timer: Focus Disc — estilo visual e som final"
+ },
+  "AidaLens icon": {
+  "de": "AidaLens-Symbol",
+  "es": "Icono de AidaLens",
+  "fr": "Icône d’AidaLens",
+  "ja": "AidaLens のアイコン",
+  "pt": "Ícone do AidaLens"
+ },
+ "Turn photos into cross stitch patterns, with DMC colors, PDF charts &amp; tracker": {
+  "de": "Fotos in Kreuzstich-Muster umwandeln: DMC-Farben, PDF-Vorlagen &amp; Tracker",
+  "es": "Convierte fotos en patrones de punto de cruz: colores DMC, PDF y seguimiento",
+  "fr": "Photo en grille point de croix : couleurs DMC, PDF à symboles et suivi",
+  "ja": "写真をクロスステッチ図案に変換。DMC糸カラー、印刷用PDF、進捗記録、オフライン対応",
+  "pt": "Transforme fotos em gráficos de ponto cruz: cores DMC, PDF e marcador"
+ },
+ "Photo to Pattern &amp; Tracker": {
+  "de": "Foto zu Vorlage &amp; Tracker",
+  "es": "Foto a patrón y seguimiento",
+  "fr": "Photo en grille et suivi",
+  "ja": "写真から図案＆ステッチ記録",
+  "pt": "Foto em gráfico e marcação"
+ },
+ "Turn any photo into a clean cross stitch pattern. Tune Anti-Confetti, get a DMC &amp; Anchor skein list, print a symbol PDF, and track every stitch. Offline, no login.": {
+  "de": "Mach aus jedem Foto ein sauberes Kreuzstich-Muster. Anti-Konfetti-Regler, Garnliste mit DMC- &amp; Anchor-Farben, Symbol-PDF zum Drucken und Stich-Tracker. Offline.",
+  "es": "Convierte cualquier foto en un patrón de punto de cruz limpio. Ajuste anticonfeti, lista de madejas DMC y Anchor, PDF con símbolos para imprimir y seguimiento.",
+  "fr": "Transformez vos photos en grilles de point de croix nettes. Réglage anti-confettis, liste de fils DMC et Anchor, PDF à symboles à imprimer et suivi des points.",
+  "ja": "写真をきれいなクロスステッチ図案に。孤立ステッチを減らす調整、DMC・Anchorの糸の買い物リスト、印刷用記号PDF、進捗記録まで。オフライン、ログイン不要。",
+  "pt": "Transforme qualquer foto em um gráfico de ponto cruz limpo. Ajuste anticonfete, lista de meadas DMC e Anchor, PDF com símbolos para imprimir e marcação dos pontos."
+ },
+ "Available in English, German, French, Spanish, Portuguese (Brazil), Italian, Korean, and Japanese.": {
+  "de": "Verfügbar auf Englisch, Deutsch, Französisch, Spanisch, Portugiesisch (Brasilien), Italienisch, Koreanisch und Japanisch.",
+  "es": "Disponible en inglés, alemán, francés, español, portugués (Brasil), italiano, coreano y japonés.",
+  "fr": "Disponible en anglais, allemand, français, espagnol, portugais (Brésil), italien, coréen et japonais.",
+  "ja": "英語、ドイツ語、フランス語、スペイン語、ポルトガル語（ブラジル）、イタリア語、韓国語、日本語に対応しています。",
+  "pt": "Disponível em inglês, alemão, francês, espanhol, português (Brasil), italiano, coreano e japonês."
+ },
+ "Photo to pattern": {
+  "de": "Fotos in Muster umwandeln",
+  "es": "Fotos a patrones",
+  "fr": "De la photo à la grille",
+  "ja": "写真から図案へ",
+  "pt": "Fotos em gráficos"
+ },
+ "AidaLens — Photo to pattern": {
+  "de": "AidaLens wandelt das Foto einer Mohnblume in ein Kreuzstich-Muster um, mit Einstellungen für DMC- oder Anchor-Garn, Stofffeinheit, Rastergröße und Farben.",
+  "es": "AidaLens convierte la foto de una amapola en un patrón de punto de cruz, con opciones de hilo DMC o Anchor, tipo de tela, tamaño de cuadrícula y colores.",
+  "fr": "AidaLens transforme la photo d’un coquelicot en grille de point de croix, avec le choix des fils DMC ou Anchor, de la toile, de la taille et des couleurs.",
+  "ja": "ケシの花の写真をクロスステッチ図案に変換するAidaLensの画面。DMCまたはAnchorの糸、布目、グリッドサイズ、色数を設定できます。",
+  "pt": "AidaLens transforma a foto de uma papoula em um gráfico de ponto cruz, com opções de linha DMC ou Anchor, tecido, tamanho da grade e cores."
+ },
+ "Clean up stray stitches": {
+  "de": "Einzelne Stiche bereinigen",
+  "es": "Elimina las puntadas aisladas",
+  "fr": "Réduire les points isolés",
+  "ja": "孤立したステッチを減らす",
+  "pt": "Reduza pontos isolados"
+ },
+ "AidaLens — Clean up stray stitches": {
+  "de": "Vorher-nachher-Vergleich in AidaLens: Verstreute Einzelstiche werden zu saubereren Farbflächen zusammengefasst.",
+  "es": "Comparación del antes y el después en AidaLens: las puntadas sueltas se agrupan en zonas de color más limpias.",
+  "fr": "Comparaison avant et après dans AidaLens : les points isolés sont regroupés en zones de couleur plus nettes.",
+  "ja": "AidaLensの調整前後の比較。散らばった単独のステッチがまとまった色の領域になります。",
+  "pt": "Comparação de antes e depois no AidaLens: pontos isolados são agrupados em áreas de cor mais limpas."
+ },
+ "Prepare your thread list": {
+  "de": "Garnliste vorbereiten",
+  "es": "Prepara tu lista de hilos",
+  "fr": "Préparez votre liste de fils",
+  "ja": "糸のリストを準備",
+  "pt": "Prepare sua lista de linhas"
+ },
+ "AidaLens — Prepare your thread list": {
+  "de": "Garnliste in AidaLens mit DMC-Farbnummern, Farbfeldern, Symbolen, Anzahl der Stränge und Kontrollkästchen.",
+  "es": "Lista de hilos de AidaLens con códigos DMC, muestras de color, símbolos, cantidad de madejas y casillas de verificación.",
+  "fr": "Liste de fils AidaLens avec codes DMC, échantillons de couleur, symboles, nombre d’écheveaux et cases à cocher.",
+  "ja": "DMCの糸番号、カラー見本、記号、必要な束数、チェックボックスを表示するAidaLensの糸リスト。",
+  "pt": "Lista de linhas do AidaLens com códigos DMC, amostras de cores, símbolos, quantidade de meadas e caixas de seleção."
+ },
+ "Track every stitch": {
+  "de": "Jeden Stich festhalten",
+  "es": "Sigue cada puntada",
+  "fr": "Suivez chaque point",
+  "ja": "ひと目ずつ記録",
+  "pt": "Acompanhe cada ponto"
+ },
+ "AidaLens — Track every stitch": {
+  "de": "Stich-Tracker in AidaLens: Fertige Stiche sind markiert und orangefarbene Stiche hervorgehoben, 9 Prozent erledigt.",
+  "es": "Seguimiento de puntadas de AidaLens: las puntadas terminadas están marcadas y las naranjas resaltadas, con un 9 por ciento completado.",
+  "fr": "Suivi des points dans AidaLens : les points terminés sont marqués et les points orange sont mis en évidence, progression de 9 %.",
+  "ja": "AidaLensの進捗記録。完了したステッチには印が付き、オレンジ色のステッチが強調表示されています（9%完了）。",
+  "pt": "Marcador de pontos do AidaLens: os pontos concluídos estão marcados e os laranja estão destacados, com 9 por cento concluído."
+ },
+ "Print symbol charts": {
+  "de": "Symboldiagramme drucken",
+  "es": "Imprime patrones con símbolos",
+  "fr": "Imprimez les grilles à symboles",
+  "ja": "記号付き図案を印刷",
+  "pt": "Imprima gráficos com símbolos"
+ },
+ "AidaLens — Print symbol charts": {
+  "de": "Druckbares AidaLens-PDF mit Deckblatt und mehrseitigem Kreuzstich-Symboldiagramm auf einem nummerierten Raster.",
+  "es": "PDF imprimible de AidaLens con una portada y un patrón de punto de cruz con símbolos de varias páginas sobre una cuadrícula numerada.",
+  "fr": "PDF imprimable AidaLens avec une couverture et une grille de point de croix à symboles sur plusieurs pages, sur un quadrillage numéroté.",
+  "ja": "表紙と、番号付きグリッド上の複数ページの記号付きクロスステッチ図案を含む、AidaLensの印刷用PDF。",
+  "pt": "PDF imprimível do AidaLens com uma capa e um gráfico de ponto cruz com símbolos em várias páginas sobre uma grade numerada."
+ },
+ "Offline, no subscription": {
+  "de": "Offline, ohne Abo",
+  "es": "Sin conexión y sin suscripción",
+  "fr": "Hors ligne, sans abonnement",
+  "ja": "オフライン、サブスクなし",
+  "pt": "Offline, sem assinatura"
+ },
+ "AidaLens — Offline, no subscription": {
+  "de": "Startbildschirm von AidaLens mit den Optionen, mit einem Foto zu beginnen, ein OXS-Diagramm zu importieren oder ein Beispielmuster auszuprobieren; offline und ohne Abo.",
+  "es": "Pantalla de inicio de AidaLens con opciones para empezar con una foto, importar un patrón OXS o probar un patrón de muestra; sin conexión y sin suscripción.",
+  "fr": "Écran d’accueil d’AidaLens permettant de partir d’une photo, d’importer une grille OXS ou d’essayer un modèle, hors ligne et sans abonnement.",
+  "ja": "AidaLensのホーム画面。写真から始める、OXS図案を読み込む、サンプル図案を試すことができます。オフラインで利用でき、サブスクはありません。",
+  "pt": "Tela inicial do AidaLens com opções para começar com uma foto, importar um gráfico OXS ou experimentar um gráfico de exemplo; offline e sem assinatura."
+ },
+ "OrehRuoy — indie Android & iOS developer. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, SewLens, AidaLens, and Visual Timer: Focus Disc.": {
+  "de": "OrehRuoy — unabhängiger Android- &amp; iOS-Entwickler. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, SewLens, AidaLens und Visual Timer: Focus Disc.",
+  "es": "OrehRuoy: desarrollador independiente de Android e iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, SewLens, AidaLens y Visual Timer: Focus Disc.",
+  "fr": "OrehRuoy — développeur indépendant Android &amp; iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, SewLens, AidaLens et Visual Timer: Focus Disc.",
+  "ja": "OrehRuoy — インディー Android &amp; iOS 開発者。Circuit Sort、Cranklings、What's 4 Dinner、Fork It、SensorFit、Spectrum Sync、StimPad、Taptico、Oil Due、Clickety、SewLens、AidaLens、Visual Timer: Focus Disc。",
+  "pt": "OrehRuoy — desenvolvedor independente de Android e iOS. Circuit Sort, Cranklings, What's 4 Dinner, Fork It, SensorFit, Spectrum Sync, StimPad, Taptico, Oil Due, Clickety, SewLens, AidaLens e Visual Timer: Focus Disc."
+ },
+ "Thirteen projects. Tap a card to jump in.": {
+  "de": "Dreizehn Projekte. Tippe auf eine Karte, um loszulegen.",
+  "es": "Trece proyectos. Toca una tarjeta para entrar.",
+  "fr": "Treize projets. Touchez une carte pour y accéder.",
+  "ja": "13のプロジェクト。カードをタップしてご覧ください。",
+  "pt": "Treze projetos. Toque em um cartão para entrar."
  }
 }
